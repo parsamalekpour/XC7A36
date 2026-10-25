@@ -576,125 +576,22 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=JFWBVRQW
 
-[GeneratedDocument1]
-DocumentPath=Project Outputs for XC7A35\BGA Escape Route - main.html
+[Document32]
+DocumentPath=POWER_WATCH.SchDoc
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
 DItemRevisionGUID=
-
-[GeneratedDocument2]
-DocumentPath=Project Outputs for XC7A35\Design Rule Check - main.html
-DItemRevisionGUID=
-
-[GeneratedDocument3]
-DocumentPath=Project Outputs for XC7A35\main.DRL
-DItemRevisionGUID=
-
-[GeneratedDocument4]
-DocumentPath=Project Outputs for XC7A35\main.DRR
-DItemRevisionGUID=
-
-[GeneratedDocument5]
-DocumentPath=Project Outputs for XC7A35\main.EXTREP
-DItemRevisionGUID=
-
-[GeneratedDocument6]
-DocumentPath=Project Outputs for XC7A35\main.G1
-DItemRevisionGUID=
-
-[GeneratedDocument7]
-DocumentPath=Project Outputs for XC7A35\main.G2
-DItemRevisionGUID=
-
-[GeneratedDocument8]
-DocumentPath=Project Outputs for XC7A35\main.G3
-DItemRevisionGUID=
-
-[GeneratedDocument9]
-DocumentPath=Project Outputs for XC7A35\main.G4
-DItemRevisionGUID=
-
-[GeneratedDocument10]
-DocumentPath=Project Outputs for XC7A35\main.G5
-DItemRevisionGUID=
-
-[GeneratedDocument11]
-DocumentPath=Project Outputs for XC7A35\main.G6
-DItemRevisionGUID=
-
-[GeneratedDocument12]
-DocumentPath=Project Outputs for XC7A35\main.GBL
-DItemRevisionGUID=
-
-[GeneratedDocument13]
-DocumentPath=Project Outputs for XC7A35\main.GBO
-DItemRevisionGUID=
-
-[GeneratedDocument14]
-DocumentPath=Project Outputs for XC7A35\main.GBP
-DItemRevisionGUID=
-
-[GeneratedDocument15]
-DocumentPath=Project Outputs for XC7A35\main.GBS
-DItemRevisionGUID=
-
-[GeneratedDocument16]
-DocumentPath=Project Outputs for XC7A35\main.GD1
-DItemRevisionGUID=
-
-[GeneratedDocument17]
-DocumentPath=Project Outputs for XC7A35\main.GG1
-DItemRevisionGUID=
-
-[GeneratedDocument18]
-DocumentPath=Project Outputs for XC7A35\main.GKO
-DItemRevisionGUID=
-
-[GeneratedDocument19]
-DocumentPath=Project Outputs for XC7A35\main.GM
-DItemRevisionGUID=
-
-[GeneratedDocument20]
-DocumentPath=Project Outputs for XC7A35\main.GM1
-DItemRevisionGUID=
-
-[GeneratedDocument21]
-DocumentPath=Project Outputs for XC7A35\main.GTL
-DItemRevisionGUID=
-
-[GeneratedDocument22]
-DocumentPath=Project Outputs for XC7A35\main.GTO
-DItemRevisionGUID=
-
-[GeneratedDocument23]
-DocumentPath=Project Outputs for XC7A35\main.GTP
-DItemRevisionGUID=
-
-[GeneratedDocument24]
-DocumentPath=Project Outputs for XC7A35\main.GTS
-DItemRevisionGUID=
-
-[GeneratedDocument25]
-DocumentPath=Project Outputs for XC7A35\main.LDP
-DItemRevisionGUID=
-
-[GeneratedDocument26]
-DocumentPath=Project Outputs for XC7A35\main.REP
-DItemRevisionGUID=
-
-[GeneratedDocument27]
-DocumentPath=Project Outputs for XC7A35\main.TXT
-DItemRevisionGUID=
-
-[GeneratedDocument28]
-DocumentPath=Project Outputs for XC7A35\Move Component(s) Origin To Grid - main.html
-DItemRevisionGUID=
-
-[GeneratedDocument29]
-DocumentPath=Project Outputs for XC7A35\Pick Place for main.csv
-DItemRevisionGUID=
-
-[GeneratedDocument30]
-DocumentPath=Project Outputs for XC7A35\Pick Place for main.txt
-DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=ESUFWTEE
 
 [Configuration1]
 Name=Sources
