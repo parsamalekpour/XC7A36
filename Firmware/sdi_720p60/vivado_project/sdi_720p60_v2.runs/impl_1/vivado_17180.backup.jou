@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Thu Dec 17 10:04:45 2026
+# Process ID: 17180
+# Current directory: D:/FPGA/sdi_720p60_v2/vivado_project/sdi_720p60_v2.runs/impl_1
+# Command line: vivado.exe -log sdi_test_top.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source sdi_test_top.tcl -notrace
+# Log file: D:/FPGA/sdi_720p60_v2/vivado_project/sdi_720p60_v2.runs/impl_1/sdi_test_top.vdi
+# Journal file: D:/FPGA/sdi_720p60_v2/vivado_project/sdi_720p60_v2.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source sdi_test_top.tcl -notrace

@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Sat Dec 19 06:46:52 2026
+# Process ID: 14964
+# Current directory: D:/FPGA/ddr3l_board_test/clock_project/ddr3l_clock_test.runs/clock_vio_synth_1
+# Command line: vivado.exe -log clock_vio.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source clock_vio.tcl
+# Log file: D:/FPGA/ddr3l_board_test/clock_project/ddr3l_clock_test.runs/clock_vio_synth_1/clock_vio.vds
+# Journal file: D:/FPGA/ddr3l_board_test/clock_project/ddr3l_clock_test.runs/clock_vio_synth_1\vivado.jou
+#-----------------------------------------------------------
+source clock_vio.tcl -notrace

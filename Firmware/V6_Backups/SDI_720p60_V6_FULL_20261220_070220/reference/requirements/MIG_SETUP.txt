@@ -1,0 +1,96 @@
+PHASE 2: MIG DDR3L configuration (only after Y1 hardware confirmed)
+=================================================================
+Why manual: Vivado is not installed here, and a hand-written .prj could
+produce invalid PHY mapping or timings. Use the actual version's MIG
+wizard and validate the fixed pins. The wrapper and native test engine
+are included; MIG must generate the calibrated PHY on your PC.
+
+1. In Vivado Tcl Console:
+       set ::full_memory 0
+       source D:/FPGA/ddr3l_board_test/create_memory_project.tcl
+   This creates a separate project and an uncustomized mig_7series_0.
+   Do NOT synthesize yet. Double-click mig_7series_0 under IP Sources.
+2. Select one DDR3 SDRAM controller, component, single-rank x8.
+   Select the actual Micron MT41K512M8DA-107 memory part or an equivalent
+   vendor-specified entry for that part. If unavailable, STOP and send
+   screenshot; do not select a random density, voltage or timing model.
+   Memory density 4 Gb, row address width 16, column width 10, BA width 3.
+   DDR3L voltage 1.35V. Do not select SSTL15/1.5V. If your MIG version
+   does not expose a compatible DDR3L part/voltage, send screenshot.
+3. Intended initial configuration:
+      Memory clock period 2500 ps (400 MHz, DDR3-800)
+      PHY/controller ratio 4:1 (UI clock 100 MHz)
+      Data width 8, data mask enabled, single CS/CK/CKE/ODT
+      Native interface (AXI disabled), 64-bit app_wdf_data/app_rd_data
+      ECC disabled; BL8; ordering Strict if offered
+      Input clock period 10000 ps (100 MHz)
+      System clock: No Buffer
+      Reference clock: No Buffer (200 MHz internally generated in wrapper)
+      System reset: Active High
+      External VREF (bank VREF pins are wired to TPS51206 VTTREF).
+      XADC internal enabled; debug signals disabled (our VIO is separate).
+      HR input termination: 50 ohm is a reasonable starting point only
+      if compatible with board/DRAM drive and signal integrity.
+      Other DDR timing, MR settings, RTT, drive defaults follow chip/MIG.
+   If a setting is absent, do not guess; send a screenshot.
+4. Choose Fixed Pin Out (existing PCB). Assign every pin using
+   mig_pin_map.csv. MIG signal DQ order is actual U8 DQ order; the PCB
+   labels DDR3_D[7:0] are swizzled at the DRAM. Do not use D0 net for DQ0.
+   mig_fixed_pins.xdc is provided as a fixed-pin reference if your GUI
+   supports XDC import. Do NOT add it as a new project constraint after
+   MIG generation. The wizard must validate/generate the PHY map.
+   Use Bank 35. DQ+DM are in T0; DQS is designated A6/A5. CK A4/A3
+   is an opposite-polarity pair in control group T1.
+   F4 is the wrapper's external Y1 system clock; no clock pin is
+   allocated by MIG when No Buffer is chosen. Clock input standard set
+   in wrapper XDC = SSTL135 with physical external VREF.
+   Keep unused F5/J3 and D4/D5 board connections undriven.
+   Click Validate. If it rejects any pin STOP; share errors.
+5. Finish wizard and Generate Output Products. Review generated
+   instantiation template (not just module name):
+   verify 29-bit app_addr, 64-bit app data, 8-bit mask, 16-bit
+   DDR address, all DDR3 port widths, no AXI, sys_clk_i, clk_ref_i,
+   sys_rst active HIGH, and init_calib_complete. Optional ports
+   may vary by version. Do not tie off undocumented inputs blindly.
+   The wrapper assumes the normal native MIG 7-series named ports;
+   if version-specific differences appear, send its .veo/.vho template.
+6. Run synthesis. Review timing and generated clocks; the wrapper
+   feeds the 100MHz F4 IBUF directly to MIG and derives a 200MHz
+   IDELAY reference using another MMCM/BUFG. MIG clocking placement
+   is NOT verified here. If PLL/MMCM placement or dedicated-clock
+   routing is rejected, STOP and send report; do not disable DDR clock
+   DRCs. Verify independent status VIO/debug hub clock is active.
+7. Run implementation; open implemented design. Source:
+       source D:/FPGA/ddr3l_board_test/check_memory_pinout.tcl
+   This compares all 39 DDR3 pins plus F4, and checks the 1.35V
+   I/O standard (reset standard must be separately reviewed).
+   It is also registered as a write_bitstream pre-hook. This check
+   does not replace MIG validation, timing closure, or electrical checks.
+   Review DRC, clocking and timing before generating bitstream.
+8. Program .bit and matching .ltx. Wait ~30 seconds then:
+       source D:/FPGA/ddr3l_board_test/read_ram_status.tcl
+   The normal success result is ref locked=1, UI alive=1,
+   calib_ok=1, ram_pass=1, ram_fail=0, test_state=5, passes=2,
+   checked_bursts=2097152 (16 MiB per pass). Both address patterns
+   have passed. A first mismatch stops and records address and data.
+   This test writes volatile DDR throughout the selected region; it
+   does not write FPGA flash. LED OFF=no ref MMCM lock, slow blink=
+   calibrating/testing, fast blink=compare or transaction failure,
+   solid ON=two completed passes and calibrated live UI.
+9. After small-region success, change top generic BURST_BITS to 26
+   in Vivado or regenerate a new memory project with ::full_memory=1
+   (save/export current MIG settings before rebuilding). Full test:
+   67,108,864 8-byte bursts per sweep, all 512 MiB. Two patterns.
+   This is a conservative single-outstanding diagnostic, not yet
+   a high-throughput DDR benchmark. Full test may take minutes.
+
+If the UI is absent, check reference clock and calibration, JTAG and
+debug hub clock. Use slow JTAG if CFGMCLK debug clock is unavailable.
+Never bypass timing or pin DRCs to make a bitstream.
+
+Status error codes: 1=read data mismatch, 2=missing end-of-burst,
+3=transaction timeout. State=0 waiting for calibration, 1 write data,
+2 write command, 3 read command, 4 read data, 5 pass, 6 fail.
+
+References: AMD UG586 (7 Series Memory Interface Solutions), DS181
+(Artix-7 timing), Micron MT41K512M8 DDR3L component datasheet.

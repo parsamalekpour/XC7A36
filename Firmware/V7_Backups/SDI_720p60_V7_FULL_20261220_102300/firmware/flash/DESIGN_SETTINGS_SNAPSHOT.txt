@@ -1,0 +1,3 @@
+Snapshot only: properties of the current open design, not verified contents of the selected MCS. Use the selected saved binary for exact deployment.
+No implemented design open. Project settings and exact binaries remain archived.
+

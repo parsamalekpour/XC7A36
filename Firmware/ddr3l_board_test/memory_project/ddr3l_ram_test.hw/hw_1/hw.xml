@@ -1,0 +1,3805 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Product Version: Vivado v2019.1 (64-bit)                     -->
+<!--                                                              -->
+<!-- Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.        -->
+
+<hwsession version="1" minor="2">
+  <device name="xc7a35t_0" gui_info="dashboard1=hw_vios[xc7a35t_0/hw_vio_1=VIO_PROBES_1;]"/>
+  <ObjectList object_type="hw_cfgmem" gui_info="">
+    <Object name="" gui_info="">
+      <Properties Property="PROGRAM.ADDRESS_RANGE" value="use_file"/>
+      <Properties Property="PROGRAM.BLANK_CHECK" value="0"/>
+      <Properties Property="PROGRAM.CFG_PROGRAM" value="1"/>
+      <Properties Property="PROGRAM.CHECKSUM" value="0"/>
+      <Properties Property="PROGRAM.ERASE" value="1"/>
+      <Properties Property="PROGRAM.FILES" value="D:/FPGA/V7_FLASH/v7_auto.mcs"/>
+      <Properties Property="PROGRAM.PRM_FILE" value=""/>
+      <Properties Property="PROGRAM.UNUSED_PIN_TERMINATION" value="pull-none"/>
+      <Properties Property="PROGRAM.VERIFY" value="1"/>
+    </Object>
+  </ObjectList>
+  <ObjectList object_type="hw_device" gui_info="">
+    <Object name="xc7a35t_0" gui_info="">
+      <Properties Property="FULL_PROBES.FILE" value="$_project_name_.runs/impl_1/sdi_rx_ddr_live_mmcm_v7_top.ltx"/>
+      <Properties Property="PROBES.FILE" value="$_project_name_.runs/impl_1/sdi_rx_ddr_live_mmcm_v7_top.ltx"/>
+      <Properties Property="PROGRAM.HW_BITSTREAM" value=""/>
+      <Properties Property="PROGRAM.HW_CFGMEM_PART" value="s25fl256sxxxxxx0-spi-x1_x2_x4"/>
+      <Properties Property="SLR.COUNT" value="1"/>
+    </Object>
+  </ObjectList>
+  <ObjectList object_type="hw_probe" gui_info="">
+    <Object name="arb_error" gui_info="hw_vios/hw_vio_1=13"/>
+    <Object name="arb_pending[6:0]" gui_info="hw_vios/hw_vio_1=8"/>
+    <Object name="bad_actual[63:0]" gui_info="hw_vios/hw_vio_1=2"/>
+    <Object name="bad_address[28:0]" gui_info="hw_vios/hw_vio_1=0"/>
+    <Object name="bad_expected[63:0]" gui_info="hw_vios/hw_vio_1=1"/>
+    <Object name="capture_attempts[31:0]" gui_info="hw_vios/hw_vio_1=3"/>
+    <Object name="capture_checked[18:0]" gui_info="hw_vios/hw_vio_1=9"/>
+    <Object name="capture_fifo_fault" gui_info="hw_vios/hw_vio_1=4"/>
+    <Object name="capture_fifo_level[9:0]" gui_info="hw_vios/hw_vio_1=10"/>
+    <Object name="capture_last_reject[3:0]" gui_info="hw_vios/hw_vio_1=15"/>
+    <Object name="capture_protocol_errors[31:0]" gui_info="hw_vios/hw_vio_1=5"/>
+    <Object name="capture_ram_errors[31:0]" gui_info="hw_vios/hw_vio_1=6"/>
+    <Object name="capture_read_digest[63:0]" gui_info="hw_vios/hw_vio_1=16"/>
+    <Object name="capture_rejected[31:0]" gui_info="hw_vios/hw_vio_1=17"/>
+    <Object name="capture_state[3:0]" gui_info="hw_vios/hw_vio_1=11"/>
+    <Object name="capture_valid" gui_info="hw_vios/hw_vio_1=14"/>
+    <Object name="capture_verified[31:0]" gui_info="hw_vios/hw_vio_1=18"/>
+    <Object name="capture_write_digest[63:0]" gui_info="hw_vios/hw_vio_1=7"/>
+    <Object name="capture_written[18:0]" gui_info="hw_vios/hw_vio_1=12"/>
+    <Object name="checked_bursts[26:0]" gui_info="hw_vios/hw_vio_1=2"/>
+    <Object name="error_code[1:0]" gui_info="hw_vios/hw_vio_1=4"/>
+    <Object name="passes[1:0]" gui_info="hw_vios/hw_vio_1=5"/>
+    <Object name="test_state[2:0]" gui_info="hw_vios/hw_vio_1=3"/>
+    <Object name="written_bursts[26:0]" gui_info="hw_vios/hw_vio_1=4"/>
+  </ObjectList>
+  <ObjectList object_type="hw_vio" gui_info="">
+    <Object name="hw_vio_1" gui_info="hw_vios/hw_vio_1/TablePreference=5	610	Name	0	2147483647	15	213	213	Value	1	2147483647	15	227	227	Activity	2	2147483647	15	44	44	Direction	3	2147483647	15	58	58	VIO	4	2147483647	15	68	68			1	6	1	Name	Value	Activity	Direction	VIO"/>
+  </ObjectList>
+  <probeset name="hw project" active="false">
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_capture_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="arb_error"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_capture_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="arb_pending[6]"/>
+        <net name="arb_pending[5]"/>
+        <net name="arb_pending[4]"/>
+        <net name="arb_pending[3]"/>
+        <net name="arb_pending[2]"/>
+        <net name="arb_pending[1]"/>
+        <net name="arb_pending[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_mem_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="bad_actual[63]"/>
+        <net name="bad_actual[62]"/>
+        <net name="bad_actual[61]"/>
+        <net name="bad_actual[60]"/>
+        <net name="bad_actual[59]"/>
+        <net name="bad_actual[58]"/>
+        <net name="bad_actual[57]"/>
+        <net name="bad_actual[56]"/>
+        <net name="bad_actual[55]"/>
+        <net name="bad_actual[54]"/>
+        <net name="bad_actual[53]"/>
+        <net name="bad_actual[52]"/>
+        <net name="bad_actual[51]"/>
+        <net name="bad_actual[50]"/>
+        <net name="bad_actual[49]"/>
+        <net name="bad_actual[48]"/>
+        <net name="bad_actual[47]"/>
+        <net name="bad_actual[46]"/>
+        <net name="bad_actual[45]"/>
+        <net name="bad_actual[44]"/>
+        <net name="bad_actual[43]"/>
+        <net name="bad_actual[42]"/>
+        <net name="bad_actual[41]"/>
+        <net name="bad_actual[40]"/>
+        <net name="bad_actual[39]"/>
+        <net name="bad_actual[38]"/>
+        <net name="bad_actual[37]"/>
+        <net name="bad_actual[36]"/>
+        <net name="bad_actual[35]"/>
+        <net name="bad_actual[34]"/>
+        <net name="bad_actual[33]"/>
+        <net name="bad_actual[32]"/>
+        <net name="bad_actual[31]"/>
+        <net name="bad_actual[30]"/>
+        <net name="bad_actual[29]"/>
+        <net name="bad_actual[28]"/>
+        <net name="bad_actual[27]"/>
+        <net name="bad_actual[26]"/>
+        <net name="bad_actual[25]"/>
+        <net name="bad_actual[24]"/>
+        <net name="bad_actual[23]"/>
+        <net name="bad_actual[22]"/>
+        <net name="bad_actual[21]"/>
+        <net name="bad_actual[20]"/>
+        <net name="bad_actual[19]"/>
+        <net name="bad_actual[18]"/>
+        <net name="bad_actual[17]"/>
+        <net name="bad_actual[16]"/>
+        <net name="bad_actual[15]"/>
+        <net name="bad_actual[14]"/>
+        <net name="bad_actual[13]"/>
+        <net name="bad_actual[12]"/>
+        <net name="bad_actual[11]"/>
+        <net name="bad_actual[10]"/>
+        <net name="bad_actual[9]"/>
+        <net name="bad_actual[8]"/>
+        <net name="bad_actual[7]"/>
+        <net name="bad_actual[6]"/>
+        <net name="bad_actual[5]"/>
+        <net name="bad_actual[4]"/>
+        <net name="bad_actual[3]"/>
+        <net name="bad_actual[2]"/>
+        <net name="bad_actual[1]"/>
+        <net name="bad_actual[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_mem_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="bad_address[28]"/>
+        <net name="bad_address[27]"/>
+        <net name="bad_address[26]"/>
+        <net name="bad_address[25]"/>
+        <net name="bad_address[24]"/>
+        <net name="bad_address[23]"/>
+        <net name="bad_address[22]"/>
+        <net name="bad_address[21]"/>
+        <net name="bad_address[20]"/>
+        <net name="bad_address[19]"/>
+        <net name="bad_address[18]"/>
+        <net name="bad_address[17]"/>
+        <net name="bad_address[16]"/>
+        <net name="bad_address[15]"/>
+        <net name="bad_address[14]"/>
+        <net name="bad_address[13]"/>
+        <net name="bad_address[12]"/>
+        <net name="bad_address[11]"/>
+        <net name="bad_address[10]"/>
+        <net name="bad_address[9]"/>
+        <net name="bad_address[8]"/>
+        <net name="bad_address[7]"/>
+        <net name="bad_address[6]"/>
+        <net name="bad_address[5]"/>
+        <net name="bad_address[4]"/>
+        <net name="bad_address[3]"/>
+        <net name="bad_address[2]"/>
+        <net name="bad_address[1]"/>
+        <net name="bad_address[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_mem_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="bad_expected[63]"/>
+        <net name="bad_expected[62]"/>
+        <net name="bad_expected[61]"/>
+        <net name="bad_expected[60]"/>
+        <net name="bad_expected[59]"/>
+        <net name="bad_expected[58]"/>
+        <net name="bad_expected[57]"/>
+        <net name="bad_expected[56]"/>
+        <net name="bad_expected[55]"/>
+        <net name="bad_expected[54]"/>
+        <net name="bad_expected[53]"/>
+        <net name="bad_expected[52]"/>
+        <net name="bad_expected[51]"/>
+        <net name="bad_expected[50]"/>
+        <net name="bad_expected[49]"/>
+        <net name="bad_expected[48]"/>
+        <net name="bad_expected[47]"/>
+        <net name="bad_expected[46]"/>
+        <net name="bad_expected[45]"/>
+        <net name="bad_expected[44]"/>
+        <net name="bad_expected[43]"/>
+        <net name="bad_expected[42]"/>
+        <net name="bad_expected[41]"/>
+        <net name="bad_expected[40]"/>
+        <net name="bad_expected[39]"/>
+        <net name="bad_expected[38]"/>
+        <net name="bad_expected[37]"/>
+        <net name="bad_expected[36]"/>
+        <net name="bad_expected[35]"/>
+        <net name="bad_expected[34]"/>
+        <net name="bad_expected[33]"/>
+        <net name="bad_expected[32]"/>
+        <net name="bad_expected[31]"/>
+        <net name="bad_expected[30]"/>
+        <net name="bad_expected[29]"/>
+        <net name="bad_expected[28]"/>
+        <net name="bad_expected[27]"/>
+        <net name="bad_expected[26]"/>
+        <net name="bad_expected[25]"/>
+        <net name="bad_expected[24]"/>
+        <net name="bad_expected[23]"/>
+        <net name="bad_expected[22]"/>
+        <net name="bad_expected[21]"/>
+        <net name="bad_expected[20]"/>
+        <net name="bad_expected[19]"/>
+        <net name="bad_expected[18]"/>
+        <net name="bad_expected[17]"/>
+        <net name="bad_expected[16]"/>
+        <net name="bad_expected[15]"/>
+        <net name="bad_expected[14]"/>
+        <net name="bad_expected[13]"/>
+        <net name="bad_expected[12]"/>
+        <net name="bad_expected[11]"/>
+        <net name="bad_expected[10]"/>
+        <net name="bad_expected[9]"/>
+        <net name="bad_expected[8]"/>
+        <net name="bad_expected[7]"/>
+        <net name="bad_expected[6]"/>
+        <net name="bad_expected[5]"/>
+        <net name="bad_expected[4]"/>
+        <net name="bad_expected[3]"/>
+        <net name="bad_expected[2]"/>
+        <net name="bad_expected[1]"/>
+        <net name="bad_expected[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_scan_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="c_crc_errors[31]"/>
+        <net name="c_crc_errors[30]"/>
+        <net name="c_crc_errors[29]"/>
+        <net name="c_crc_errors[28]"/>
+        <net name="c_crc_errors[27]"/>
+        <net name="c_crc_errors[26]"/>
+        <net name="c_crc_errors[25]"/>
+        <net name="c_crc_errors[24]"/>
+        <net name="c_crc_errors[23]"/>
+        <net name="c_crc_errors[22]"/>
+        <net name="c_crc_errors[21]"/>
+        <net name="c_crc_errors[20]"/>
+        <net name="c_crc_errors[19]"/>
+        <net name="c_crc_errors[18]"/>
+        <net name="c_crc_errors[17]"/>
+        <net name="c_crc_errors[16]"/>
+        <net name="c_crc_errors[15]"/>
+        <net name="c_crc_errors[14]"/>
+        <net name="c_crc_errors[13]"/>
+        <net name="c_crc_errors[12]"/>
+        <net name="c_crc_errors[11]"/>
+        <net name="c_crc_errors[10]"/>
+        <net name="c_crc_errors[9]"/>
+        <net name="c_crc_errors[8]"/>
+        <net name="c_crc_errors[7]"/>
+        <net name="c_crc_errors[6]"/>
+        <net name="c_crc_errors[5]"/>
+        <net name="c_crc_errors[4]"/>
+        <net name="c_crc_errors[3]"/>
+        <net name="c_crc_errors[2]"/>
+        <net name="c_crc_errors[1]"/>
+        <net name="c_crc_errors[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_status_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="calib_ok"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_capture_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="capture_attempts[31]"/>
+        <net name="capture_attempts[30]"/>
+        <net name="capture_attempts[29]"/>
+        <net name="capture_attempts[28]"/>
+        <net name="capture_attempts[27]"/>
+        <net name="capture_attempts[26]"/>
+        <net name="capture_attempts[25]"/>
+        <net name="capture_attempts[24]"/>
+        <net name="capture_attempts[23]"/>
+        <net name="capture_attempts[22]"/>
+        <net name="capture_attempts[21]"/>
+        <net name="capture_attempts[20]"/>
+        <net name="capture_attempts[19]"/>
+        <net name="capture_attempts[18]"/>
+        <net name="capture_attempts[17]"/>
+        <net name="capture_attempts[16]"/>
+        <net name="capture_attempts[15]"/>
+        <net name="capture_attempts[14]"/>
+        <net name="capture_attempts[13]"/>
+        <net name="capture_attempts[12]"/>
+        <net name="capture_attempts[11]"/>
+        <net name="capture_attempts[10]"/>
+        <net name="capture_attempts[9]"/>
+        <net name="capture_attempts[8]"/>
+        <net name="capture_attempts[7]"/>
+        <net name="capture_attempts[6]"/>
+        <net name="capture_attempts[5]"/>
+        <net name="capture_attempts[4]"/>
+        <net name="capture_attempts[3]"/>
+        <net name="capture_attempts[2]"/>
+        <net name="capture_attempts[1]"/>
+        <net name="capture_attempts[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_live_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="capture_bank[1]"/>
+        <net name="capture_bank[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_capture_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="UNSIGNED"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="capture_checked[18]"/>
+        <net name="capture_checked[17]"/>
+        <net name="capture_checked[16]"/>
+        <net name="capture_checked[15]"/>
+        <net name="capture_checked[14]"/>
+        <net name="capture_checked[13]"/>
+        <net name="capture_checked[12]"/>
+        <net name="capture_checked[11]"/>
+        <net name="capture_checked[10]"/>
+        <net name="capture_checked[9]"/>
+        <net name="capture_checked[8]"/>
+        <net name="capture_checked[7]"/>
+        <net name="capture_checked[6]"/>
+        <net name="capture_checked[5]"/>
+        <net name="capture_checked[4]"/>
+        <net name="capture_checked[3]"/>
+        <net name="capture_checked[2]"/>
+        <net name="capture_checked[1]"/>
+        <net name="capture_checked[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_capture_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="capture_fifo_fault"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_capture_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="capture_fifo_level[9]"/>
+        <net name="capture_fifo_level[8]"/>
+        <net name="capture_fifo_level[7]"/>
+        <net name="capture_fifo_level[6]"/>
+        <net name="capture_fifo_level[5]"/>
+        <net name="capture_fifo_level[4]"/>
+        <net name="capture_fifo_level[3]"/>
+        <net name="capture_fifo_level[2]"/>
+        <net name="capture_fifo_level[1]"/>
+        <net name="capture_fifo_level[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_capture_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="capture_last_reject[3]"/>
+        <net name="capture_last_reject[2]"/>
+        <net name="capture_last_reject[1]"/>
+        <net name="capture_last_reject[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_capture_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="capture_protocol_errors[31]"/>
+        <net name="capture_protocol_errors[30]"/>
+        <net name="capture_protocol_errors[29]"/>
+        <net name="capture_protocol_errors[28]"/>
+        <net name="capture_protocol_errors[27]"/>
+        <net name="capture_protocol_errors[26]"/>
+        <net name="capture_protocol_errors[25]"/>
+        <net name="capture_protocol_errors[24]"/>
+        <net name="capture_protocol_errors[23]"/>
+        <net name="capture_protocol_errors[22]"/>
+        <net name="capture_protocol_errors[21]"/>
+        <net name="capture_protocol_errors[20]"/>
+        <net name="capture_protocol_errors[19]"/>
+        <net name="capture_protocol_errors[18]"/>
+        <net name="capture_protocol_errors[17]"/>
+        <net name="capture_protocol_errors[16]"/>
+        <net name="capture_protocol_errors[15]"/>
+        <net name="capture_protocol_errors[14]"/>
+        <net name="capture_protocol_errors[13]"/>
+        <net name="capture_protocol_errors[12]"/>
+        <net name="capture_protocol_errors[11]"/>
+        <net name="capture_protocol_errors[10]"/>
+        <net name="capture_protocol_errors[9]"/>
+        <net name="capture_protocol_errors[8]"/>
+        <net name="capture_protocol_errors[7]"/>
+        <net name="capture_protocol_errors[6]"/>
+        <net name="capture_protocol_errors[5]"/>
+        <net name="capture_protocol_errors[4]"/>
+        <net name="capture_protocol_errors[3]"/>
+        <net name="capture_protocol_errors[2]"/>
+        <net name="capture_protocol_errors[1]"/>
+        <net name="capture_protocol_errors[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_capture_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="capture_ram_errors[31]"/>
+        <net name="capture_ram_errors[30]"/>
+        <net name="capture_ram_errors[29]"/>
+        <net name="capture_ram_errors[28]"/>
+        <net name="capture_ram_errors[27]"/>
+        <net name="capture_ram_errors[26]"/>
+        <net name="capture_ram_errors[25]"/>
+        <net name="capture_ram_errors[24]"/>
+        <net name="capture_ram_errors[23]"/>
+        <net name="capture_ram_errors[22]"/>
+        <net name="capture_ram_errors[21]"/>
+        <net name="capture_ram_errors[20]"/>
+        <net name="capture_ram_errors[19]"/>
+        <net name="capture_ram_errors[18]"/>
+        <net name="capture_ram_errors[17]"/>
+        <net name="capture_ram_errors[16]"/>
+        <net name="capture_ram_errors[15]"/>
+        <net name="capture_ram_errors[14]"/>
+        <net name="capture_ram_errors[13]"/>
+        <net name="capture_ram_errors[12]"/>
+        <net name="capture_ram_errors[11]"/>
+        <net name="capture_ram_errors[10]"/>
+        <net name="capture_ram_errors[9]"/>
+        <net name="capture_ram_errors[8]"/>
+        <net name="capture_ram_errors[7]"/>
+        <net name="capture_ram_errors[6]"/>
+        <net name="capture_ram_errors[5]"/>
+        <net name="capture_ram_errors[4]"/>
+        <net name="capture_ram_errors[3]"/>
+        <net name="capture_ram_errors[2]"/>
+        <net name="capture_ram_errors[1]"/>
+        <net name="capture_ram_errors[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_capture_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="capture_read_digest[63]"/>
+        <net name="capture_read_digest[62]"/>
+        <net name="capture_read_digest[61]"/>
+        <net name="capture_read_digest[60]"/>
+        <net name="capture_read_digest[59]"/>
+        <net name="capture_read_digest[58]"/>
+        <net name="capture_read_digest[57]"/>
+        <net name="capture_read_digest[56]"/>
+        <net name="capture_read_digest[55]"/>
+        <net name="capture_read_digest[54]"/>
+        <net name="capture_read_digest[53]"/>
+        <net name="capture_read_digest[52]"/>
+        <net name="capture_read_digest[51]"/>
+        <net name="capture_read_digest[50]"/>
+        <net name="capture_read_digest[49]"/>
+        <net name="capture_read_digest[48]"/>
+        <net name="capture_read_digest[47]"/>
+        <net name="capture_read_digest[46]"/>
+        <net name="capture_read_digest[45]"/>
+        <net name="capture_read_digest[44]"/>
+        <net name="capture_read_digest[43]"/>
+        <net name="capture_read_digest[42]"/>
+        <net name="capture_read_digest[41]"/>
+        <net name="capture_read_digest[40]"/>
+        <net name="capture_read_digest[39]"/>
+        <net name="capture_read_digest[38]"/>
+        <net name="capture_read_digest[37]"/>
+        <net name="capture_read_digest[36]"/>
+        <net name="capture_read_digest[35]"/>
+        <net name="capture_read_digest[34]"/>
+        <net name="capture_read_digest[33]"/>
+        <net name="capture_read_digest[32]"/>
+        <net name="capture_read_digest[31]"/>
+        <net name="capture_read_digest[30]"/>
+        <net name="capture_read_digest[29]"/>
+        <net name="capture_read_digest[28]"/>
+        <net name="capture_read_digest[27]"/>
+        <net name="capture_read_digest[26]"/>
+        <net name="capture_read_digest[25]"/>
+        <net name="capture_read_digest[24]"/>
+        <net name="capture_read_digest[23]"/>
+        <net name="capture_read_digest[22]"/>
+        <net name="capture_read_digest[21]"/>
+        <net name="capture_read_digest[20]"/>
+        <net name="capture_read_digest[19]"/>
+        <net name="capture_read_digest[18]"/>
+        <net name="capture_read_digest[17]"/>
+        <net name="capture_read_digest[16]"/>
+        <net name="capture_read_digest[15]"/>
+        <net name="capture_read_digest[14]"/>
+        <net name="capture_read_digest[13]"/>
+        <net name="capture_read_digest[12]"/>
+        <net name="capture_read_digest[11]"/>
+        <net name="capture_read_digest[10]"/>
+        <net name="capture_read_digest[9]"/>
+        <net name="capture_read_digest[8]"/>
+        <net name="capture_read_digest[7]"/>
+        <net name="capture_read_digest[6]"/>
+        <net name="capture_read_digest[5]"/>
+        <net name="capture_read_digest[4]"/>
+        <net name="capture_read_digest[3]"/>
+        <net name="capture_read_digest[2]"/>
+        <net name="capture_read_digest[1]"/>
+        <net name="capture_read_digest[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_capture_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="capture_rejected[31]"/>
+        <net name="capture_rejected[30]"/>
+        <net name="capture_rejected[29]"/>
+        <net name="capture_rejected[28]"/>
+        <net name="capture_rejected[27]"/>
+        <net name="capture_rejected[26]"/>
+        <net name="capture_rejected[25]"/>
+        <net name="capture_rejected[24]"/>
+        <net name="capture_rejected[23]"/>
+        <net name="capture_rejected[22]"/>
+        <net name="capture_rejected[21]"/>
+        <net name="capture_rejected[20]"/>
+        <net name="capture_rejected[19]"/>
+        <net name="capture_rejected[18]"/>
+        <net name="capture_rejected[17]"/>
+        <net name="capture_rejected[16]"/>
+        <net name="capture_rejected[15]"/>
+        <net name="capture_rejected[14]"/>
+        <net name="capture_rejected[13]"/>
+        <net name="capture_rejected[12]"/>
+        <net name="capture_rejected[11]"/>
+        <net name="capture_rejected[10]"/>
+        <net name="capture_rejected[9]"/>
+        <net name="capture_rejected[8]"/>
+        <net name="capture_rejected[7]"/>
+        <net name="capture_rejected[6]"/>
+        <net name="capture_rejected[5]"/>
+        <net name="capture_rejected[4]"/>
+        <net name="capture_rejected[3]"/>
+        <net name="capture_rejected[2]"/>
+        <net name="capture_rejected[1]"/>
+        <net name="capture_rejected[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_capture_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="capture_state[3]"/>
+        <net name="capture_state[2]"/>
+        <net name="capture_state[1]"/>
+        <net name="capture_state[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_capture_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="capture_valid"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_capture_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="capture_verified[31]"/>
+        <net name="capture_verified[30]"/>
+        <net name="capture_verified[29]"/>
+        <net name="capture_verified[28]"/>
+        <net name="capture_verified[27]"/>
+        <net name="capture_verified[26]"/>
+        <net name="capture_verified[25]"/>
+        <net name="capture_verified[24]"/>
+        <net name="capture_verified[23]"/>
+        <net name="capture_verified[22]"/>
+        <net name="capture_verified[21]"/>
+        <net name="capture_verified[20]"/>
+        <net name="capture_verified[19]"/>
+        <net name="capture_verified[18]"/>
+        <net name="capture_verified[17]"/>
+        <net name="capture_verified[16]"/>
+        <net name="capture_verified[15]"/>
+        <net name="capture_verified[14]"/>
+        <net name="capture_verified[13]"/>
+        <net name="capture_verified[12]"/>
+        <net name="capture_verified[11]"/>
+        <net name="capture_verified[10]"/>
+        <net name="capture_verified[9]"/>
+        <net name="capture_verified[8]"/>
+        <net name="capture_verified[7]"/>
+        <net name="capture_verified[6]"/>
+        <net name="capture_verified[5]"/>
+        <net name="capture_verified[4]"/>
+        <net name="capture_verified[3]"/>
+        <net name="capture_verified[2]"/>
+        <net name="capture_verified[1]"/>
+        <net name="capture_verified[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_capture_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="capture_write_digest[63]"/>
+        <net name="capture_write_digest[62]"/>
+        <net name="capture_write_digest[61]"/>
+        <net name="capture_write_digest[60]"/>
+        <net name="capture_write_digest[59]"/>
+        <net name="capture_write_digest[58]"/>
+        <net name="capture_write_digest[57]"/>
+        <net name="capture_write_digest[56]"/>
+        <net name="capture_write_digest[55]"/>
+        <net name="capture_write_digest[54]"/>
+        <net name="capture_write_digest[53]"/>
+        <net name="capture_write_digest[52]"/>
+        <net name="capture_write_digest[51]"/>
+        <net name="capture_write_digest[50]"/>
+        <net name="capture_write_digest[49]"/>
+        <net name="capture_write_digest[48]"/>
+        <net name="capture_write_digest[47]"/>
+        <net name="capture_write_digest[46]"/>
+        <net name="capture_write_digest[45]"/>
+        <net name="capture_write_digest[44]"/>
+        <net name="capture_write_digest[43]"/>
+        <net name="capture_write_digest[42]"/>
+        <net name="capture_write_digest[41]"/>
+        <net name="capture_write_digest[40]"/>
+        <net name="capture_write_digest[39]"/>
+        <net name="capture_write_digest[38]"/>
+        <net name="capture_write_digest[37]"/>
+        <net name="capture_write_digest[36]"/>
+        <net name="capture_write_digest[35]"/>
+        <net name="capture_write_digest[34]"/>
+        <net name="capture_write_digest[33]"/>
+        <net name="capture_write_digest[32]"/>
+        <net name="capture_write_digest[31]"/>
+        <net name="capture_write_digest[30]"/>
+        <net name="capture_write_digest[29]"/>
+        <net name="capture_write_digest[28]"/>
+        <net name="capture_write_digest[27]"/>
+        <net name="capture_write_digest[26]"/>
+        <net name="capture_write_digest[25]"/>
+        <net name="capture_write_digest[24]"/>
+        <net name="capture_write_digest[23]"/>
+        <net name="capture_write_digest[22]"/>
+        <net name="capture_write_digest[21]"/>
+        <net name="capture_write_digest[20]"/>
+        <net name="capture_write_digest[19]"/>
+        <net name="capture_write_digest[18]"/>
+        <net name="capture_write_digest[17]"/>
+        <net name="capture_write_digest[16]"/>
+        <net name="capture_write_digest[15]"/>
+        <net name="capture_write_digest[14]"/>
+        <net name="capture_write_digest[13]"/>
+        <net name="capture_write_digest[12]"/>
+        <net name="capture_write_digest[11]"/>
+        <net name="capture_write_digest[10]"/>
+        <net name="capture_write_digest[9]"/>
+        <net name="capture_write_digest[8]"/>
+        <net name="capture_write_digest[7]"/>
+        <net name="capture_write_digest[6]"/>
+        <net name="capture_write_digest[5]"/>
+        <net name="capture_write_digest[4]"/>
+        <net name="capture_write_digest[3]"/>
+        <net name="capture_write_digest[2]"/>
+        <net name="capture_write_digest[1]"/>
+        <net name="capture_write_digest[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_capture_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="capture_written[18]"/>
+        <net name="capture_written[17]"/>
+        <net name="capture_written[16]"/>
+        <net name="capture_written[15]"/>
+        <net name="capture_written[14]"/>
+        <net name="capture_written[13]"/>
+        <net name="capture_written[12]"/>
+        <net name="capture_written[11]"/>
+        <net name="capture_written[10]"/>
+        <net name="capture_written[9]"/>
+        <net name="capture_written[8]"/>
+        <net name="capture_written[7]"/>
+        <net name="capture_written[6]"/>
+        <net name="capture_written[5]"/>
+        <net name="capture_written[4]"/>
+        <net name="capture_written[3]"/>
+        <net name="capture_written[2]"/>
+        <net name="capture_written[1]"/>
+        <net name="capture_written[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="hw_vio_1"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="checked_bursts[26]"/>
+        <net name="checked_bursts[25]"/>
+        <net name="checked_bursts[24]"/>
+        <net name="checked_bursts[23]"/>
+        <net name="checked_bursts[22]"/>
+        <net name="checked_bursts[21]"/>
+        <net name="checked_bursts[20]"/>
+        <net name="checked_bursts[19]"/>
+        <net name="checked_bursts[18]"/>
+        <net name="checked_bursts[17]"/>
+        <net name="checked_bursts[16]"/>
+        <net name="checked_bursts[15]"/>
+        <net name="checked_bursts[14]"/>
+        <net name="checked_bursts[13]"/>
+        <net name="checked_bursts[12]"/>
+        <net name="checked_bursts[11]"/>
+        <net name="checked_bursts[10]"/>
+        <net name="checked_bursts[9]"/>
+        <net name="checked_bursts[8]"/>
+        <net name="checked_bursts[7]"/>
+        <net name="checked_bursts[6]"/>
+        <net name="checked_bursts[5]"/>
+        <net name="checked_bursts[4]"/>
+        <net name="checked_bursts[3]"/>
+        <net name="checked_bursts[2]"/>
+        <net name="checked_bursts[1]"/>
+        <net name="checked_bursts[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_status_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="core_ref_locked"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_scan_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="crc_bad_lines[31]"/>
+        <net name="crc_bad_lines[30]"/>
+        <net name="crc_bad_lines[29]"/>
+        <net name="crc_bad_lines[28]"/>
+        <net name="crc_bad_lines[27]"/>
+        <net name="crc_bad_lines[26]"/>
+        <net name="crc_bad_lines[25]"/>
+        <net name="crc_bad_lines[24]"/>
+        <net name="crc_bad_lines[23]"/>
+        <net name="crc_bad_lines[22]"/>
+        <net name="crc_bad_lines[21]"/>
+        <net name="crc_bad_lines[20]"/>
+        <net name="crc_bad_lines[19]"/>
+        <net name="crc_bad_lines[18]"/>
+        <net name="crc_bad_lines[17]"/>
+        <net name="crc_bad_lines[16]"/>
+        <net name="crc_bad_lines[15]"/>
+        <net name="crc_bad_lines[14]"/>
+        <net name="crc_bad_lines[13]"/>
+        <net name="crc_bad_lines[12]"/>
+        <net name="crc_bad_lines[11]"/>
+        <net name="crc_bad_lines[10]"/>
+        <net name="crc_bad_lines[9]"/>
+        <net name="crc_bad_lines[8]"/>
+        <net name="crc_bad_lines[7]"/>
+        <net name="crc_bad_lines[6]"/>
+        <net name="crc_bad_lines[5]"/>
+        <net name="crc_bad_lines[4]"/>
+        <net name="crc_bad_lines[3]"/>
+        <net name="crc_bad_lines[2]"/>
+        <net name="crc_bad_lines[1]"/>
+        <net name="crc_bad_lines[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="hw_vio_1"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="error_code[1]"/>
+        <net name="error_code[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="hw_vio_1"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="error_code[3]"/>
+        <net name="error_code[2]"/>
+        <net name="error_code[1]"/>
+        <net name="error_code[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_tx_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="fifo_rd_level[9]"/>
+        <net name="fifo_rd_level[8]"/>
+        <net name="fifo_rd_level[7]"/>
+        <net name="fifo_rd_level[6]"/>
+        <net name="fifo_rd_level[5]"/>
+        <net name="fifo_rd_level[4]"/>
+        <net name="fifo_rd_level[3]"/>
+        <net name="fifo_rd_level[2]"/>
+        <net name="fifo_rd_level[1]"/>
+        <net name="fifo_rd_level[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_mem_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="fifo_wr_level[9]"/>
+        <net name="fifo_wr_level[8]"/>
+        <net name="fifo_wr_level[7]"/>
+        <net name="fifo_wr_level[6]"/>
+        <net name="fifo_wr_level[5]"/>
+        <net name="fifo_wr_level[4]"/>
+        <net name="fifo_wr_level[3]"/>
+        <net name="fifo_wr_level[2]"/>
+        <net name="fifo_wr_level[1]"/>
+        <net name="fifo_wr_level[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="hw_vio_1"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="fill_cycles[39]"/>
+        <net name="fill_cycles[38]"/>
+        <net name="fill_cycles[37]"/>
+        <net name="fill_cycles[36]"/>
+        <net name="fill_cycles[35]"/>
+        <net name="fill_cycles[34]"/>
+        <net name="fill_cycles[33]"/>
+        <net name="fill_cycles[32]"/>
+        <net name="fill_cycles[31]"/>
+        <net name="fill_cycles[30]"/>
+        <net name="fill_cycles[29]"/>
+        <net name="fill_cycles[28]"/>
+        <net name="fill_cycles[27]"/>
+        <net name="fill_cycles[26]"/>
+        <net name="fill_cycles[25]"/>
+        <net name="fill_cycles[24]"/>
+        <net name="fill_cycles[23]"/>
+        <net name="fill_cycles[22]"/>
+        <net name="fill_cycles[21]"/>
+        <net name="fill_cycles[20]"/>
+        <net name="fill_cycles[19]"/>
+        <net name="fill_cycles[18]"/>
+        <net name="fill_cycles[17]"/>
+        <net name="fill_cycles[16]"/>
+        <net name="fill_cycles[15]"/>
+        <net name="fill_cycles[14]"/>
+        <net name="fill_cycles[13]"/>
+        <net name="fill_cycles[12]"/>
+        <net name="fill_cycles[11]"/>
+        <net name="fill_cycles[10]"/>
+        <net name="fill_cycles[9]"/>
+        <net name="fill_cycles[8]"/>
+        <net name="fill_cycles[7]"/>
+        <net name="fill_cycles[6]"/>
+        <net name="fill_cycles[5]"/>
+        <net name="fill_cycles[4]"/>
+        <net name="fill_cycles[3]"/>
+        <net name="fill_cycles[2]"/>
+        <net name="fill_cycles[1]"/>
+        <net name="fill_cycles[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_mem_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="frame_written[18]"/>
+        <net name="frame_written[17]"/>
+        <net name="frame_written[16]"/>
+        <net name="frame_written[15]"/>
+        <net name="frame_written[14]"/>
+        <net name="frame_written[13]"/>
+        <net name="frame_written[12]"/>
+        <net name="frame_written[11]"/>
+        <net name="frame_written[10]"/>
+        <net name="frame_written[9]"/>
+        <net name="frame_written[8]"/>
+        <net name="frame_written[7]"/>
+        <net name="frame_written[6]"/>
+        <net name="frame_written[5]"/>
+        <net name="frame_written[4]"/>
+        <net name="frame_written[3]"/>
+        <net name="frame_written[2]"/>
+        <net name="frame_written[1]"/>
+        <net name="frame_written[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_scan_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="framing_errors[31]"/>
+        <net name="framing_errors[30]"/>
+        <net name="framing_errors[29]"/>
+        <net name="framing_errors[28]"/>
+        <net name="framing_errors[27]"/>
+        <net name="framing_errors[26]"/>
+        <net name="framing_errors[25]"/>
+        <net name="framing_errors[24]"/>
+        <net name="framing_errors[23]"/>
+        <net name="framing_errors[22]"/>
+        <net name="framing_errors[21]"/>
+        <net name="framing_errors[20]"/>
+        <net name="framing_errors[19]"/>
+        <net name="framing_errors[18]"/>
+        <net name="framing_errors[17]"/>
+        <net name="framing_errors[16]"/>
+        <net name="framing_errors[15]"/>
+        <net name="framing_errors[14]"/>
+        <net name="framing_errors[13]"/>
+        <net name="framing_errors[12]"/>
+        <net name="framing_errors[11]"/>
+        <net name="framing_errors[10]"/>
+        <net name="framing_errors[9]"/>
+        <net name="framing_errors[8]"/>
+        <net name="framing_errors[7]"/>
+        <net name="framing_errors[6]"/>
+        <net name="framing_errors[5]"/>
+        <net name="framing_errors[4]"/>
+        <net name="framing_errors[3]"/>
+        <net name="framing_errors[2]"/>
+        <net name="framing_errors[1]"/>
+        <net name="framing_errors[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_live_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="free_bank[1]"/>
+        <net name="free_bank[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_mem_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="init_checked[18]"/>
+        <net name="init_checked[17]"/>
+        <net name="init_checked[16]"/>
+        <net name="init_checked[15]"/>
+        <net name="init_checked[14]"/>
+        <net name="init_checked[13]"/>
+        <net name="init_checked[12]"/>
+        <net name="init_checked[11]"/>
+        <net name="init_checked[10]"/>
+        <net name="init_checked[9]"/>
+        <net name="init_checked[8]"/>
+        <net name="init_checked[7]"/>
+        <net name="init_checked[6]"/>
+        <net name="init_checked[5]"/>
+        <net name="init_checked[4]"/>
+        <net name="init_checked[3]"/>
+        <net name="init_checked[2]"/>
+        <net name="init_checked[1]"/>
+        <net name="init_checked[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_scan_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="lines_checked[31]"/>
+        <net name="lines_checked[30]"/>
+        <net name="lines_checked[29]"/>
+        <net name="lines_checked[28]"/>
+        <net name="lines_checked[27]"/>
+        <net name="lines_checked[26]"/>
+        <net name="lines_checked[25]"/>
+        <net name="lines_checked[24]"/>
+        <net name="lines_checked[23]"/>
+        <net name="lines_checked[22]"/>
+        <net name="lines_checked[21]"/>
+        <net name="lines_checked[20]"/>
+        <net name="lines_checked[19]"/>
+        <net name="lines_checked[18]"/>
+        <net name="lines_checked[17]"/>
+        <net name="lines_checked[16]"/>
+        <net name="lines_checked[15]"/>
+        <net name="lines_checked[14]"/>
+        <net name="lines_checked[13]"/>
+        <net name="lines_checked[12]"/>
+        <net name="lines_checked[11]"/>
+        <net name="lines_checked[10]"/>
+        <net name="lines_checked[9]"/>
+        <net name="lines_checked[8]"/>
+        <net name="lines_checked[7]"/>
+        <net name="lines_checked[6]"/>
+        <net name="lines_checked[5]"/>
+        <net name="lines_checked[4]"/>
+        <net name="lines_checked[3]"/>
+        <net name="lines_checked[2]"/>
+        <net name="lines_checked[1]"/>
+        <net name="lines_checked[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_live_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="live_read_frames[31]"/>
+        <net name="live_read_frames[30]"/>
+        <net name="live_read_frames[29]"/>
+        <net name="live_read_frames[28]"/>
+        <net name="live_read_frames[27]"/>
+        <net name="live_read_frames[26]"/>
+        <net name="live_read_frames[25]"/>
+        <net name="live_read_frames[24]"/>
+        <net name="live_read_frames[23]"/>
+        <net name="live_read_frames[22]"/>
+        <net name="live_read_frames[21]"/>
+        <net name="live_read_frames[20]"/>
+        <net name="live_read_frames[19]"/>
+        <net name="live_read_frames[18]"/>
+        <net name="live_read_frames[17]"/>
+        <net name="live_read_frames[16]"/>
+        <net name="live_read_frames[15]"/>
+        <net name="live_read_frames[14]"/>
+        <net name="live_read_frames[13]"/>
+        <net name="live_read_frames[12]"/>
+        <net name="live_read_frames[11]"/>
+        <net name="live_read_frames[10]"/>
+        <net name="live_read_frames[9]"/>
+        <net name="live_read_frames[8]"/>
+        <net name="live_read_frames[7]"/>
+        <net name="live_read_frames[6]"/>
+        <net name="live_read_frames[5]"/>
+        <net name="live_read_frames[4]"/>
+        <net name="live_read_frames[3]"/>
+        <net name="live_read_frames[2]"/>
+        <net name="live_read_frames[1]"/>
+        <net name="live_read_frames[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_live_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="live_switches[31]"/>
+        <net name="live_switches[30]"/>
+        <net name="live_switches[29]"/>
+        <net name="live_switches[28]"/>
+        <net name="live_switches[27]"/>
+        <net name="live_switches[26]"/>
+        <net name="live_switches[25]"/>
+        <net name="live_switches[24]"/>
+        <net name="live_switches[23]"/>
+        <net name="live_switches[22]"/>
+        <net name="live_switches[21]"/>
+        <net name="live_switches[20]"/>
+        <net name="live_switches[19]"/>
+        <net name="live_switches[18]"/>
+        <net name="live_switches[17]"/>
+        <net name="live_switches[16]"/>
+        <net name="live_switches[15]"/>
+        <net name="live_switches[14]"/>
+        <net name="live_switches[13]"/>
+        <net name="live_switches[12]"/>
+        <net name="live_switches[11]"/>
+        <net name="live_switches[10]"/>
+        <net name="live_switches[9]"/>
+        <net name="live_switches[8]"/>
+        <net name="live_switches[7]"/>
+        <net name="live_switches[6]"/>
+        <net name="live_switches[5]"/>
+        <net name="live_switches[4]"/>
+        <net name="live_switches[3]"/>
+        <net name="live_switches[2]"/>
+        <net name="live_switches[1]"/>
+        <net name="live_switches[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_mem_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="mem_error_code[3]"/>
+        <net name="mem_error_code[2]"/>
+        <net name="mem_error_code[1]"/>
+        <net name="mem_error_code[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_mem_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="mem_state[2]"/>
+        <net name="mem_state[1]"/>
+        <net name="mem_state[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_tx_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="min_fifo_level[9]"/>
+        <net name="min_fifo_level[8]"/>
+        <net name="min_fifo_level[7]"/>
+        <net name="min_fifo_level[6]"/>
+        <net name="min_fifo_level[5]"/>
+        <net name="min_fifo_level[4]"/>
+        <net name="min_fifo_level[3]"/>
+        <net name="min_fifo_level[2]"/>
+        <net name="min_fifo_level[1]"/>
+        <net name="min_fifo_level[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="hw_vio_1"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="mixed_cycles[39]"/>
+        <net name="mixed_cycles[38]"/>
+        <net name="mixed_cycles[37]"/>
+        <net name="mixed_cycles[36]"/>
+        <net name="mixed_cycles[35]"/>
+        <net name="mixed_cycles[34]"/>
+        <net name="mixed_cycles[33]"/>
+        <net name="mixed_cycles[32]"/>
+        <net name="mixed_cycles[31]"/>
+        <net name="mixed_cycles[30]"/>
+        <net name="mixed_cycles[29]"/>
+        <net name="mixed_cycles[28]"/>
+        <net name="mixed_cycles[27]"/>
+        <net name="mixed_cycles[26]"/>
+        <net name="mixed_cycles[25]"/>
+        <net name="mixed_cycles[24]"/>
+        <net name="mixed_cycles[23]"/>
+        <net name="mixed_cycles[22]"/>
+        <net name="mixed_cycles[21]"/>
+        <net name="mixed_cycles[20]"/>
+        <net name="mixed_cycles[19]"/>
+        <net name="mixed_cycles[18]"/>
+        <net name="mixed_cycles[17]"/>
+        <net name="mixed_cycles[16]"/>
+        <net name="mixed_cycles[15]"/>
+        <net name="mixed_cycles[14]"/>
+        <net name="mixed_cycles[13]"/>
+        <net name="mixed_cycles[12]"/>
+        <net name="mixed_cycles[11]"/>
+        <net name="mixed_cycles[10]"/>
+        <net name="mixed_cycles[9]"/>
+        <net name="mixed_cycles[8]"/>
+        <net name="mixed_cycles[7]"/>
+        <net name="mixed_cycles[6]"/>
+        <net name="mixed_cycles[5]"/>
+        <net name="mixed_cycles[4]"/>
+        <net name="mixed_cycles[3]"/>
+        <net name="mixed_cycles[2]"/>
+        <net name="mixed_cycles[1]"/>
+        <net name="mixed_cycles[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="hw_vio_1"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="mixed_read_half"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="hw_vio_1"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="mixed_sweeps[31]"/>
+        <net name="mixed_sweeps[30]"/>
+        <net name="mixed_sweeps[29]"/>
+        <net name="mixed_sweeps[28]"/>
+        <net name="mixed_sweeps[27]"/>
+        <net name="mixed_sweeps[26]"/>
+        <net name="mixed_sweeps[25]"/>
+        <net name="mixed_sweeps[24]"/>
+        <net name="mixed_sweeps[23]"/>
+        <net name="mixed_sweeps[22]"/>
+        <net name="mixed_sweeps[21]"/>
+        <net name="mixed_sweeps[20]"/>
+        <net name="mixed_sweeps[19]"/>
+        <net name="mixed_sweeps[18]"/>
+        <net name="mixed_sweeps[17]"/>
+        <net name="mixed_sweeps[16]"/>
+        <net name="mixed_sweeps[15]"/>
+        <net name="mixed_sweeps[14]"/>
+        <net name="mixed_sweeps[13]"/>
+        <net name="mixed_sweeps[12]"/>
+        <net name="mixed_sweeps[11]"/>
+        <net name="mixed_sweeps[10]"/>
+        <net name="mixed_sweeps[9]"/>
+        <net name="mixed_sweeps[8]"/>
+        <net name="mixed_sweeps[7]"/>
+        <net name="mixed_sweeps[6]"/>
+        <net name="mixed_sweeps[5]"/>
+        <net name="mixed_sweeps[4]"/>
+        <net name="mixed_sweeps[3]"/>
+        <net name="mixed_sweeps[2]"/>
+        <net name="mixed_sweeps[1]"/>
+        <net name="mixed_sweeps[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="mmcm_reset"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_live_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="owner_error"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_scan_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="pass_mask[20]"/>
+        <net name="pass_mask[19]"/>
+        <net name="pass_mask[18]"/>
+        <net name="pass_mask[17]"/>
+        <net name="pass_mask[16]"/>
+        <net name="pass_mask[15]"/>
+        <net name="pass_mask[14]"/>
+        <net name="pass_mask[13]"/>
+        <net name="pass_mask[12]"/>
+        <net name="pass_mask[11]"/>
+        <net name="pass_mask[10]"/>
+        <net name="pass_mask[9]"/>
+        <net name="pass_mask[8]"/>
+        <net name="pass_mask[7]"/>
+        <net name="pass_mask[6]"/>
+        <net name="pass_mask[5]"/>
+        <net name="pass_mask[4]"/>
+        <net name="pass_mask[3]"/>
+        <net name="pass_mask[2]"/>
+        <net name="pass_mask[1]"/>
+        <net name="pass_mask[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="hw_vio_1"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="passes[1]"/>
+        <net name="passes[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_live_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="pending_bank[1]"/>
+        <net name="pending_bank[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_mem_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="pending_reads[6]"/>
+        <net name="pending_reads[5]"/>
+        <net name="pending_reads[4]"/>
+        <net name="pending_reads[3]"/>
+        <net name="pending_reads[2]"/>
+        <net name="pending_reads[1]"/>
+        <net name="pending_reads[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_live_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="BINARY"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="pending_valid"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_scan_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="phase_step[8]"/>
+        <net name="phase_step[7]"/>
+        <net name="phase_step[6]"/>
+        <net name="phase_step[5]"/>
+        <net name="phase_step[4]"/>
+        <net name="phase_step[3]"/>
+        <net name="phase_step[2]"/>
+        <net name="phase_step[1]"/>
+        <net name="phase_step[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_live_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="play_bank[1]"/>
+        <net name="play_bank[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_mem_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="play_bursts[47]"/>
+        <net name="play_bursts[46]"/>
+        <net name="play_bursts[45]"/>
+        <net name="play_bursts[44]"/>
+        <net name="play_bursts[43]"/>
+        <net name="play_bursts[42]"/>
+        <net name="play_bursts[41]"/>
+        <net name="play_bursts[40]"/>
+        <net name="play_bursts[39]"/>
+        <net name="play_bursts[38]"/>
+        <net name="play_bursts[37]"/>
+        <net name="play_bursts[36]"/>
+        <net name="play_bursts[35]"/>
+        <net name="play_bursts[34]"/>
+        <net name="play_bursts[33]"/>
+        <net name="play_bursts[32]"/>
+        <net name="play_bursts[31]"/>
+        <net name="play_bursts[30]"/>
+        <net name="play_bursts[29]"/>
+        <net name="play_bursts[28]"/>
+        <net name="play_bursts[27]"/>
+        <net name="play_bursts[26]"/>
+        <net name="play_bursts[25]"/>
+        <net name="play_bursts[24]"/>
+        <net name="play_bursts[23]"/>
+        <net name="play_bursts[22]"/>
+        <net name="play_bursts[21]"/>
+        <net name="play_bursts[20]"/>
+        <net name="play_bursts[19]"/>
+        <net name="play_bursts[18]"/>
+        <net name="play_bursts[17]"/>
+        <net name="play_bursts[16]"/>
+        <net name="play_bursts[15]"/>
+        <net name="play_bursts[14]"/>
+        <net name="play_bursts[13]"/>
+        <net name="play_bursts[12]"/>
+        <net name="play_bursts[11]"/>
+        <net name="play_bursts[10]"/>
+        <net name="play_bursts[9]"/>
+        <net name="play_bursts[8]"/>
+        <net name="play_bursts[7]"/>
+        <net name="play_bursts[6]"/>
+        <net name="play_bursts[5]"/>
+        <net name="play_bursts[4]"/>
+        <net name="play_bursts[3]"/>
+        <net name="play_bursts[2]"/>
+        <net name="play_bursts[1]"/>
+        <net name="play_bursts[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_status_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="playback_active"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_tx_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="played_frames[31]"/>
+        <net name="played_frames[30]"/>
+        <net name="played_frames[29]"/>
+        <net name="played_frames[28]"/>
+        <net name="played_frames[27]"/>
+        <net name="played_frames[26]"/>
+        <net name="played_frames[25]"/>
+        <net name="played_frames[24]"/>
+        <net name="played_frames[23]"/>
+        <net name="played_frames[22]"/>
+        <net name="played_frames[21]"/>
+        <net name="played_frames[20]"/>
+        <net name="played_frames[19]"/>
+        <net name="played_frames[18]"/>
+        <net name="played_frames[17]"/>
+        <net name="played_frames[16]"/>
+        <net name="played_frames[15]"/>
+        <net name="played_frames[14]"/>
+        <net name="played_frames[13]"/>
+        <net name="played_frames[12]"/>
+        <net name="played_frames[11]"/>
+        <net name="played_frames[10]"/>
+        <net name="played_frames[9]"/>
+        <net name="played_frames[8]"/>
+        <net name="played_frames[7]"/>
+        <net name="played_frames[6]"/>
+        <net name="played_frames[5]"/>
+        <net name="played_frames[4]"/>
+        <net name="played_frames[3]"/>
+        <net name="played_frames[2]"/>
+        <net name="played_frames[1]"/>
+        <net name="played_frames[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_tx_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="played_words[47]"/>
+        <net name="played_words[46]"/>
+        <net name="played_words[45]"/>
+        <net name="played_words[44]"/>
+        <net name="played_words[43]"/>
+        <net name="played_words[42]"/>
+        <net name="played_words[41]"/>
+        <net name="played_words[40]"/>
+        <net name="played_words[39]"/>
+        <net name="played_words[38]"/>
+        <net name="played_words[37]"/>
+        <net name="played_words[36]"/>
+        <net name="played_words[35]"/>
+        <net name="played_words[34]"/>
+        <net name="played_words[33]"/>
+        <net name="played_words[32]"/>
+        <net name="played_words[31]"/>
+        <net name="played_words[30]"/>
+        <net name="played_words[29]"/>
+        <net name="played_words[28]"/>
+        <net name="played_words[27]"/>
+        <net name="played_words[26]"/>
+        <net name="played_words[25]"/>
+        <net name="played_words[24]"/>
+        <net name="played_words[23]"/>
+        <net name="played_words[22]"/>
+        <net name="played_words[21]"/>
+        <net name="played_words[20]"/>
+        <net name="played_words[19]"/>
+        <net name="played_words[18]"/>
+        <net name="played_words[17]"/>
+        <net name="played_words[16]"/>
+        <net name="played_words[15]"/>
+        <net name="played_words[14]"/>
+        <net name="played_words[13]"/>
+        <net name="played_words[12]"/>
+        <net name="played_words[11]"/>
+        <net name="played_words[10]"/>
+        <net name="played_words[9]"/>
+        <net name="played_words[8]"/>
+        <net name="played_words[7]"/>
+        <net name="played_words[6]"/>
+        <net name="played_words[5]"/>
+        <net name="played_words[4]"/>
+        <net name="played_words[3]"/>
+        <net name="played_words[2]"/>
+        <net name="played_words[1]"/>
+        <net name="played_words[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_live_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="published_frames[31]"/>
+        <net name="published_frames[30]"/>
+        <net name="published_frames[29]"/>
+        <net name="published_frames[28]"/>
+        <net name="published_frames[27]"/>
+        <net name="published_frames[26]"/>
+        <net name="published_frames[25]"/>
+        <net name="published_frames[24]"/>
+        <net name="published_frames[23]"/>
+        <net name="published_frames[22]"/>
+        <net name="published_frames[21]"/>
+        <net name="published_frames[20]"/>
+        <net name="published_frames[19]"/>
+        <net name="published_frames[18]"/>
+        <net name="published_frames[17]"/>
+        <net name="published_frames[16]"/>
+        <net name="published_frames[15]"/>
+        <net name="published_frames[14]"/>
+        <net name="published_frames[13]"/>
+        <net name="published_frames[12]"/>
+        <net name="published_frames[11]"/>
+        <net name="published_frames[10]"/>
+        <net name="published_frames[9]"/>
+        <net name="published_frames[8]"/>
+        <net name="published_frames[7]"/>
+        <net name="published_frames[6]"/>
+        <net name="published_frames[5]"/>
+        <net name="published_frames[4]"/>
+        <net name="published_frames[3]"/>
+        <net name="published_frames[2]"/>
+        <net name="published_frames[1]"/>
+        <net name="published_frames[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_scan_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="qualified_status[1]"/>
+        <net name="qualified_status[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_status_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="ram_fail"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="hw_vio_2"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="ram_pass"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_mem_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="ram_read_frames[31]"/>
+        <net name="ram_read_frames[30]"/>
+        <net name="ram_read_frames[29]"/>
+        <net name="ram_read_frames[28]"/>
+        <net name="ram_read_frames[27]"/>
+        <net name="ram_read_frames[26]"/>
+        <net name="ram_read_frames[25]"/>
+        <net name="ram_read_frames[24]"/>
+        <net name="ram_read_frames[23]"/>
+        <net name="ram_read_frames[22]"/>
+        <net name="ram_read_frames[21]"/>
+        <net name="ram_read_frames[20]"/>
+        <net name="ram_read_frames[19]"/>
+        <net name="ram_read_frames[18]"/>
+        <net name="ram_read_frames[17]"/>
+        <net name="ram_read_frames[16]"/>
+        <net name="ram_read_frames[15]"/>
+        <net name="ram_read_frames[14]"/>
+        <net name="ram_read_frames[13]"/>
+        <net name="ram_read_frames[12]"/>
+        <net name="ram_read_frames[11]"/>
+        <net name="ram_read_frames[10]"/>
+        <net name="ram_read_frames[9]"/>
+        <net name="ram_read_frames[8]"/>
+        <net name="ram_read_frames[7]"/>
+        <net name="ram_read_frames[6]"/>
+        <net name="ram_read_frames[5]"/>
+        <net name="ram_read_frames[4]"/>
+        <net name="ram_read_frames[3]"/>
+        <net name="ram_read_frames[2]"/>
+        <net name="ram_read_frames[1]"/>
+        <net name="ram_read_frames[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_status_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="ram_verified"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="hw_vio_1"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="region_bursts[26]"/>
+        <net name="region_bursts[25]"/>
+        <net name="region_bursts[24]"/>
+        <net name="region_bursts[23]"/>
+        <net name="region_bursts[22]"/>
+        <net name="region_bursts[21]"/>
+        <net name="region_bursts[20]"/>
+        <net name="region_bursts[19]"/>
+        <net name="region_bursts[18]"/>
+        <net name="region_bursts[17]"/>
+        <net name="region_bursts[16]"/>
+        <net name="region_bursts[15]"/>
+        <net name="region_bursts[14]"/>
+        <net name="region_bursts[13]"/>
+        <net name="region_bursts[12]"/>
+        <net name="region_bursts[11]"/>
+        <net name="region_bursts[10]"/>
+        <net name="region_bursts[9]"/>
+        <net name="region_bursts[8]"/>
+        <net name="region_bursts[7]"/>
+        <net name="region_bursts[6]"/>
+        <net name="region_bursts[5]"/>
+        <net name="region_bursts[4]"/>
+        <net name="region_bursts[3]"/>
+        <net name="region_bursts[2]"/>
+        <net name="region_bursts[1]"/>
+        <net name="region_bursts[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_live_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="repeat_frames[31]"/>
+        <net name="repeat_frames[30]"/>
+        <net name="repeat_frames[29]"/>
+        <net name="repeat_frames[28]"/>
+        <net name="repeat_frames[27]"/>
+        <net name="repeat_frames[26]"/>
+        <net name="repeat_frames[25]"/>
+        <net name="repeat_frames[24]"/>
+        <net name="repeat_frames[23]"/>
+        <net name="repeat_frames[22]"/>
+        <net name="repeat_frames[21]"/>
+        <net name="repeat_frames[20]"/>
+        <net name="repeat_frames[19]"/>
+        <net name="repeat_frames[18]"/>
+        <net name="repeat_frames[17]"/>
+        <net name="repeat_frames[16]"/>
+        <net name="repeat_frames[15]"/>
+        <net name="repeat_frames[14]"/>
+        <net name="repeat_frames[13]"/>
+        <net name="repeat_frames[12]"/>
+        <net name="repeat_frames[11]"/>
+        <net name="repeat_frames[10]"/>
+        <net name="repeat_frames[9]"/>
+        <net name="repeat_frames[8]"/>
+        <net name="repeat_frames[7]"/>
+        <net name="repeat_frames[6]"/>
+        <net name="repeat_frames[5]"/>
+        <net name="repeat_frames[4]"/>
+        <net name="repeat_frames[3]"/>
+        <net name="repeat_frames[2]"/>
+        <net name="repeat_frames[1]"/>
+        <net name="repeat_frames[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_status_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="run_interrupted"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_cdr_locked"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_cdr_losses[31]"/>
+        <net name="rx_cdr_losses[30]"/>
+        <net name="rx_cdr_losses[29]"/>
+        <net name="rx_cdr_losses[28]"/>
+        <net name="rx_cdr_losses[27]"/>
+        <net name="rx_cdr_losses[26]"/>
+        <net name="rx_cdr_losses[25]"/>
+        <net name="rx_cdr_losses[24]"/>
+        <net name="rx_cdr_losses[23]"/>
+        <net name="rx_cdr_losses[22]"/>
+        <net name="rx_cdr_losses[21]"/>
+        <net name="rx_cdr_losses[20]"/>
+        <net name="rx_cdr_losses[19]"/>
+        <net name="rx_cdr_losses[18]"/>
+        <net name="rx_cdr_losses[17]"/>
+        <net name="rx_cdr_losses[16]"/>
+        <net name="rx_cdr_losses[15]"/>
+        <net name="rx_cdr_losses[14]"/>
+        <net name="rx_cdr_losses[13]"/>
+        <net name="rx_cdr_losses[12]"/>
+        <net name="rx_cdr_losses[11]"/>
+        <net name="rx_cdr_losses[10]"/>
+        <net name="rx_cdr_losses[9]"/>
+        <net name="rx_cdr_losses[8]"/>
+        <net name="rx_cdr_losses[7]"/>
+        <net name="rx_cdr_losses[6]"/>
+        <net name="rx_cdr_losses[5]"/>
+        <net name="rx_cdr_losses[4]"/>
+        <net name="rx_cdr_losses[3]"/>
+        <net name="rx_cdr_losses[2]"/>
+        <net name="rx_cdr_losses[1]"/>
+        <net name="rx_cdr_losses[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_feedback_stop_events[31]"/>
+        <net name="rx_feedback_stop_events[30]"/>
+        <net name="rx_feedback_stop_events[29]"/>
+        <net name="rx_feedback_stop_events[28]"/>
+        <net name="rx_feedback_stop_events[27]"/>
+        <net name="rx_feedback_stop_events[26]"/>
+        <net name="rx_feedback_stop_events[25]"/>
+        <net name="rx_feedback_stop_events[24]"/>
+        <net name="rx_feedback_stop_events[23]"/>
+        <net name="rx_feedback_stop_events[22]"/>
+        <net name="rx_feedback_stop_events[21]"/>
+        <net name="rx_feedback_stop_events[20]"/>
+        <net name="rx_feedback_stop_events[19]"/>
+        <net name="rx_feedback_stop_events[18]"/>
+        <net name="rx_feedback_stop_events[17]"/>
+        <net name="rx_feedback_stop_events[16]"/>
+        <net name="rx_feedback_stop_events[15]"/>
+        <net name="rx_feedback_stop_events[14]"/>
+        <net name="rx_feedback_stop_events[13]"/>
+        <net name="rx_feedback_stop_events[12]"/>
+        <net name="rx_feedback_stop_events[11]"/>
+        <net name="rx_feedback_stop_events[10]"/>
+        <net name="rx_feedback_stop_events[9]"/>
+        <net name="rx_feedback_stop_events[8]"/>
+        <net name="rx_feedback_stop_events[7]"/>
+        <net name="rx_feedback_stop_events[6]"/>
+        <net name="rx_feedback_stop_events[5]"/>
+        <net name="rx_feedback_stop_events[4]"/>
+        <net name="rx_feedback_stop_events[3]"/>
+        <net name="rx_feedback_stop_events[2]"/>
+        <net name="rx_feedback_stop_events[1]"/>
+        <net name="rx_feedback_stop_events[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_feedback_stopped"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_guard_state[1]"/>
+        <net name="rx_guard_state[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_input_stop_events[31]"/>
+        <net name="rx_input_stop_events[30]"/>
+        <net name="rx_input_stop_events[29]"/>
+        <net name="rx_input_stop_events[28]"/>
+        <net name="rx_input_stop_events[27]"/>
+        <net name="rx_input_stop_events[26]"/>
+        <net name="rx_input_stop_events[25]"/>
+        <net name="rx_input_stop_events[24]"/>
+        <net name="rx_input_stop_events[23]"/>
+        <net name="rx_input_stop_events[22]"/>
+        <net name="rx_input_stop_events[21]"/>
+        <net name="rx_input_stop_events[20]"/>
+        <net name="rx_input_stop_events[19]"/>
+        <net name="rx_input_stop_events[18]"/>
+        <net name="rx_input_stop_events[17]"/>
+        <net name="rx_input_stop_events[16]"/>
+        <net name="rx_input_stop_events[15]"/>
+        <net name="rx_input_stop_events[14]"/>
+        <net name="rx_input_stop_events[13]"/>
+        <net name="rx_input_stop_events[12]"/>
+        <net name="rx_input_stop_events[11]"/>
+        <net name="rx_input_stop_events[10]"/>
+        <net name="rx_input_stop_events[9]"/>
+        <net name="rx_input_stop_events[8]"/>
+        <net name="rx_input_stop_events[7]"/>
+        <net name="rx_input_stop_events[6]"/>
+        <net name="rx_input_stop_events[5]"/>
+        <net name="rx_input_stop_events[4]"/>
+        <net name="rx_input_stop_events[3]"/>
+        <net name="rx_input_stop_events[2]"/>
+        <net name="rx_input_stop_events[1]"/>
+        <net name="rx_input_stop_events[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_input_stopped"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_light_losses[31]"/>
+        <net name="rx_light_losses[30]"/>
+        <net name="rx_light_losses[29]"/>
+        <net name="rx_light_losses[28]"/>
+        <net name="rx_light_losses[27]"/>
+        <net name="rx_light_losses[26]"/>
+        <net name="rx_light_losses[25]"/>
+        <net name="rx_light_losses[24]"/>
+        <net name="rx_light_losses[23]"/>
+        <net name="rx_light_losses[22]"/>
+        <net name="rx_light_losses[21]"/>
+        <net name="rx_light_losses[20]"/>
+        <net name="rx_light_losses[19]"/>
+        <net name="rx_light_losses[18]"/>
+        <net name="rx_light_losses[17]"/>
+        <net name="rx_light_losses[16]"/>
+        <net name="rx_light_losses[15]"/>
+        <net name="rx_light_losses[14]"/>
+        <net name="rx_light_losses[13]"/>
+        <net name="rx_light_losses[12]"/>
+        <net name="rx_light_losses[11]"/>
+        <net name="rx_light_losses[10]"/>
+        <net name="rx_light_losses[9]"/>
+        <net name="rx_light_losses[8]"/>
+        <net name="rx_light_losses[7]"/>
+        <net name="rx_light_losses[6]"/>
+        <net name="rx_light_losses[5]"/>
+        <net name="rx_light_losses[4]"/>
+        <net name="rx_light_losses[3]"/>
+        <net name="rx_light_losses[2]"/>
+        <net name="rx_light_losses[1]"/>
+        <net name="rx_light_losses[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_light_present"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_link_ready"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_lock_current_cycles[31]"/>
+        <net name="rx_lock_current_cycles[30]"/>
+        <net name="rx_lock_current_cycles[29]"/>
+        <net name="rx_lock_current_cycles[28]"/>
+        <net name="rx_lock_current_cycles[27]"/>
+        <net name="rx_lock_current_cycles[26]"/>
+        <net name="rx_lock_current_cycles[25]"/>
+        <net name="rx_lock_current_cycles[24]"/>
+        <net name="rx_lock_current_cycles[23]"/>
+        <net name="rx_lock_current_cycles[22]"/>
+        <net name="rx_lock_current_cycles[21]"/>
+        <net name="rx_lock_current_cycles[20]"/>
+        <net name="rx_lock_current_cycles[19]"/>
+        <net name="rx_lock_current_cycles[18]"/>
+        <net name="rx_lock_current_cycles[17]"/>
+        <net name="rx_lock_current_cycles[16]"/>
+        <net name="rx_lock_current_cycles[15]"/>
+        <net name="rx_lock_current_cycles[14]"/>
+        <net name="rx_lock_current_cycles[13]"/>
+        <net name="rx_lock_current_cycles[12]"/>
+        <net name="rx_lock_current_cycles[11]"/>
+        <net name="rx_lock_current_cycles[10]"/>
+        <net name="rx_lock_current_cycles[9]"/>
+        <net name="rx_lock_current_cycles[8]"/>
+        <net name="rx_lock_current_cycles[7]"/>
+        <net name="rx_lock_current_cycles[6]"/>
+        <net name="rx_lock_current_cycles[5]"/>
+        <net name="rx_lock_current_cycles[4]"/>
+        <net name="rx_lock_current_cycles[3]"/>
+        <net name="rx_lock_current_cycles[2]"/>
+        <net name="rx_lock_current_cycles[1]"/>
+        <net name="rx_lock_current_cycles[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_lock_last_cycles[31]"/>
+        <net name="rx_lock_last_cycles[30]"/>
+        <net name="rx_lock_last_cycles[29]"/>
+        <net name="rx_lock_last_cycles[28]"/>
+        <net name="rx_lock_last_cycles[27]"/>
+        <net name="rx_lock_last_cycles[26]"/>
+        <net name="rx_lock_last_cycles[25]"/>
+        <net name="rx_lock_last_cycles[24]"/>
+        <net name="rx_lock_last_cycles[23]"/>
+        <net name="rx_lock_last_cycles[22]"/>
+        <net name="rx_lock_last_cycles[21]"/>
+        <net name="rx_lock_last_cycles[20]"/>
+        <net name="rx_lock_last_cycles[19]"/>
+        <net name="rx_lock_last_cycles[18]"/>
+        <net name="rx_lock_last_cycles[17]"/>
+        <net name="rx_lock_last_cycles[16]"/>
+        <net name="rx_lock_last_cycles[15]"/>
+        <net name="rx_lock_last_cycles[14]"/>
+        <net name="rx_lock_last_cycles[13]"/>
+        <net name="rx_lock_last_cycles[12]"/>
+        <net name="rx_lock_last_cycles[11]"/>
+        <net name="rx_lock_last_cycles[10]"/>
+        <net name="rx_lock_last_cycles[9]"/>
+        <net name="rx_lock_last_cycles[8]"/>
+        <net name="rx_lock_last_cycles[7]"/>
+        <net name="rx_lock_last_cycles[6]"/>
+        <net name="rx_lock_last_cycles[5]"/>
+        <net name="rx_lock_last_cycles[4]"/>
+        <net name="rx_lock_last_cycles[3]"/>
+        <net name="rx_lock_last_cycles[2]"/>
+        <net name="rx_lock_last_cycles[1]"/>
+        <net name="rx_lock_last_cycles[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_lock_max_cycles[31]"/>
+        <net name="rx_lock_max_cycles[30]"/>
+        <net name="rx_lock_max_cycles[29]"/>
+        <net name="rx_lock_max_cycles[28]"/>
+        <net name="rx_lock_max_cycles[27]"/>
+        <net name="rx_lock_max_cycles[26]"/>
+        <net name="rx_lock_max_cycles[25]"/>
+        <net name="rx_lock_max_cycles[24]"/>
+        <net name="rx_lock_max_cycles[23]"/>
+        <net name="rx_lock_max_cycles[22]"/>
+        <net name="rx_lock_max_cycles[21]"/>
+        <net name="rx_lock_max_cycles[20]"/>
+        <net name="rx_lock_max_cycles[19]"/>
+        <net name="rx_lock_max_cycles[18]"/>
+        <net name="rx_lock_max_cycles[17]"/>
+        <net name="rx_lock_max_cycles[16]"/>
+        <net name="rx_lock_max_cycles[15]"/>
+        <net name="rx_lock_max_cycles[14]"/>
+        <net name="rx_lock_max_cycles[13]"/>
+        <net name="rx_lock_max_cycles[12]"/>
+        <net name="rx_lock_max_cycles[11]"/>
+        <net name="rx_lock_max_cycles[10]"/>
+        <net name="rx_lock_max_cycles[9]"/>
+        <net name="rx_lock_max_cycles[8]"/>
+        <net name="rx_lock_max_cycles[7]"/>
+        <net name="rx_lock_max_cycles[6]"/>
+        <net name="rx_lock_max_cycles[5]"/>
+        <net name="rx_lock_max_cycles[4]"/>
+        <net name="rx_lock_max_cycles[3]"/>
+        <net name="rx_lock_max_cycles[2]"/>
+        <net name="rx_lock_max_cycles[1]"/>
+        <net name="rx_lock_max_cycles[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_meter_valid"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_meter_windows[31]"/>
+        <net name="rx_meter_windows[30]"/>
+        <net name="rx_meter_windows[29]"/>
+        <net name="rx_meter_windows[28]"/>
+        <net name="rx_meter_windows[27]"/>
+        <net name="rx_meter_windows[26]"/>
+        <net name="rx_meter_windows[25]"/>
+        <net name="rx_meter_windows[24]"/>
+        <net name="rx_meter_windows[23]"/>
+        <net name="rx_meter_windows[22]"/>
+        <net name="rx_meter_windows[21]"/>
+        <net name="rx_meter_windows[20]"/>
+        <net name="rx_meter_windows[19]"/>
+        <net name="rx_meter_windows[18]"/>
+        <net name="rx_meter_windows[17]"/>
+        <net name="rx_meter_windows[16]"/>
+        <net name="rx_meter_windows[15]"/>
+        <net name="rx_meter_windows[14]"/>
+        <net name="rx_meter_windows[13]"/>
+        <net name="rx_meter_windows[12]"/>
+        <net name="rx_meter_windows[11]"/>
+        <net name="rx_meter_windows[10]"/>
+        <net name="rx_meter_windows[9]"/>
+        <net name="rx_meter_windows[8]"/>
+        <net name="rx_meter_windows[7]"/>
+        <net name="rx_meter_windows[6]"/>
+        <net name="rx_meter_windows[5]"/>
+        <net name="rx_meter_windows[4]"/>
+        <net name="rx_meter_windows[3]"/>
+        <net name="rx_meter_windows[2]"/>
+        <net name="rx_meter_windows[1]"/>
+        <net name="rx_meter_windows[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_mmcm_attempts[31]"/>
+        <net name="rx_mmcm_attempts[30]"/>
+        <net name="rx_mmcm_attempts[29]"/>
+        <net name="rx_mmcm_attempts[28]"/>
+        <net name="rx_mmcm_attempts[27]"/>
+        <net name="rx_mmcm_attempts[26]"/>
+        <net name="rx_mmcm_attempts[25]"/>
+        <net name="rx_mmcm_attempts[24]"/>
+        <net name="rx_mmcm_attempts[23]"/>
+        <net name="rx_mmcm_attempts[22]"/>
+        <net name="rx_mmcm_attempts[21]"/>
+        <net name="rx_mmcm_attempts[20]"/>
+        <net name="rx_mmcm_attempts[19]"/>
+        <net name="rx_mmcm_attempts[18]"/>
+        <net name="rx_mmcm_attempts[17]"/>
+        <net name="rx_mmcm_attempts[16]"/>
+        <net name="rx_mmcm_attempts[15]"/>
+        <net name="rx_mmcm_attempts[14]"/>
+        <net name="rx_mmcm_attempts[13]"/>
+        <net name="rx_mmcm_attempts[12]"/>
+        <net name="rx_mmcm_attempts[11]"/>
+        <net name="rx_mmcm_attempts[10]"/>
+        <net name="rx_mmcm_attempts[9]"/>
+        <net name="rx_mmcm_attempts[8]"/>
+        <net name="rx_mmcm_attempts[7]"/>
+        <net name="rx_mmcm_attempts[6]"/>
+        <net name="rx_mmcm_attempts[5]"/>
+        <net name="rx_mmcm_attempts[4]"/>
+        <net name="rx_mmcm_attempts[3]"/>
+        <net name="rx_mmcm_attempts[2]"/>
+        <net name="rx_mmcm_attempts[1]"/>
+        <net name="rx_mmcm_attempts[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_mmcm_losses[31]"/>
+        <net name="rx_mmcm_losses[30]"/>
+        <net name="rx_mmcm_losses[29]"/>
+        <net name="rx_mmcm_losses[28]"/>
+        <net name="rx_mmcm_losses[27]"/>
+        <net name="rx_mmcm_losses[26]"/>
+        <net name="rx_mmcm_losses[25]"/>
+        <net name="rx_mmcm_losses[24]"/>
+        <net name="rx_mmcm_losses[23]"/>
+        <net name="rx_mmcm_losses[22]"/>
+        <net name="rx_mmcm_losses[21]"/>
+        <net name="rx_mmcm_losses[20]"/>
+        <net name="rx_mmcm_losses[19]"/>
+        <net name="rx_mmcm_losses[18]"/>
+        <net name="rx_mmcm_losses[17]"/>
+        <net name="rx_mmcm_losses[16]"/>
+        <net name="rx_mmcm_losses[15]"/>
+        <net name="rx_mmcm_losses[14]"/>
+        <net name="rx_mmcm_losses[13]"/>
+        <net name="rx_mmcm_losses[12]"/>
+        <net name="rx_mmcm_losses[11]"/>
+        <net name="rx_mmcm_losses[10]"/>
+        <net name="rx_mmcm_losses[9]"/>
+        <net name="rx_mmcm_losses[8]"/>
+        <net name="rx_mmcm_losses[7]"/>
+        <net name="rx_mmcm_losses[6]"/>
+        <net name="rx_mmcm_losses[5]"/>
+        <net name="rx_mmcm_losses[4]"/>
+        <net name="rx_mmcm_losses[3]"/>
+        <net name="rx_mmcm_losses[2]"/>
+        <net name="rx_mmcm_losses[1]"/>
+        <net name="rx_mmcm_losses[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_mmcm_raw_status"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_mmcm_retries[31]"/>
+        <net name="rx_mmcm_retries[30]"/>
+        <net name="rx_mmcm_retries[29]"/>
+        <net name="rx_mmcm_retries[28]"/>
+        <net name="rx_mmcm_retries[27]"/>
+        <net name="rx_mmcm_retries[26]"/>
+        <net name="rx_mmcm_retries[25]"/>
+        <net name="rx_mmcm_retries[24]"/>
+        <net name="rx_mmcm_retries[23]"/>
+        <net name="rx_mmcm_retries[22]"/>
+        <net name="rx_mmcm_retries[21]"/>
+        <net name="rx_mmcm_retries[20]"/>
+        <net name="rx_mmcm_retries[19]"/>
+        <net name="rx_mmcm_retries[18]"/>
+        <net name="rx_mmcm_retries[17]"/>
+        <net name="rx_mmcm_retries[16]"/>
+        <net name="rx_mmcm_retries[15]"/>
+        <net name="rx_mmcm_retries[14]"/>
+        <net name="rx_mmcm_retries[13]"/>
+        <net name="rx_mmcm_retries[12]"/>
+        <net name="rx_mmcm_retries[11]"/>
+        <net name="rx_mmcm_retries[10]"/>
+        <net name="rx_mmcm_retries[9]"/>
+        <net name="rx_mmcm_retries[8]"/>
+        <net name="rx_mmcm_retries[7]"/>
+        <net name="rx_mmcm_retries[6]"/>
+        <net name="rx_mmcm_retries[5]"/>
+        <net name="rx_mmcm_retries[4]"/>
+        <net name="rx_mmcm_retries[3]"/>
+        <net name="rx_mmcm_retries[2]"/>
+        <net name="rx_mmcm_retries[1]"/>
+        <net name="rx_mmcm_retries[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_phys_reset"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_ps_completions[31]"/>
+        <net name="rx_ps_completions[30]"/>
+        <net name="rx_ps_completions[29]"/>
+        <net name="rx_ps_completions[28]"/>
+        <net name="rx_ps_completions[27]"/>
+        <net name="rx_ps_completions[26]"/>
+        <net name="rx_ps_completions[25]"/>
+        <net name="rx_ps_completions[24]"/>
+        <net name="rx_ps_completions[23]"/>
+        <net name="rx_ps_completions[22]"/>
+        <net name="rx_ps_completions[21]"/>
+        <net name="rx_ps_completions[20]"/>
+        <net name="rx_ps_completions[19]"/>
+        <net name="rx_ps_completions[18]"/>
+        <net name="rx_ps_completions[17]"/>
+        <net name="rx_ps_completions[16]"/>
+        <net name="rx_ps_completions[15]"/>
+        <net name="rx_ps_completions[14]"/>
+        <net name="rx_ps_completions[13]"/>
+        <net name="rx_ps_completions[12]"/>
+        <net name="rx_ps_completions[11]"/>
+        <net name="rx_ps_completions[10]"/>
+        <net name="rx_ps_completions[9]"/>
+        <net name="rx_ps_completions[8]"/>
+        <net name="rx_ps_completions[7]"/>
+        <net name="rx_ps_completions[6]"/>
+        <net name="rx_ps_completions[5]"/>
+        <net name="rx_ps_completions[4]"/>
+        <net name="rx_ps_completions[3]"/>
+        <net name="rx_ps_completions[2]"/>
+        <net name="rx_ps_completions[1]"/>
+        <net name="rx_ps_completions[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_ps_requests[31]"/>
+        <net name="rx_ps_requests[30]"/>
+        <net name="rx_ps_requests[29]"/>
+        <net name="rx_ps_requests[28]"/>
+        <net name="rx_ps_requests[27]"/>
+        <net name="rx_ps_requests[26]"/>
+        <net name="rx_ps_requests[25]"/>
+        <net name="rx_ps_requests[24]"/>
+        <net name="rx_ps_requests[23]"/>
+        <net name="rx_ps_requests[22]"/>
+        <net name="rx_ps_requests[21]"/>
+        <net name="rx_ps_requests[20]"/>
+        <net name="rx_ps_requests[19]"/>
+        <net name="rx_ps_requests[18]"/>
+        <net name="rx_ps_requests[17]"/>
+        <net name="rx_ps_requests[16]"/>
+        <net name="rx_ps_requests[15]"/>
+        <net name="rx_ps_requests[14]"/>
+        <net name="rx_ps_requests[13]"/>
+        <net name="rx_ps_requests[12]"/>
+        <net name="rx_ps_requests[11]"/>
+        <net name="rx_ps_requests[10]"/>
+        <net name="rx_ps_requests[9]"/>
+        <net name="rx_ps_requests[8]"/>
+        <net name="rx_ps_requests[7]"/>
+        <net name="rx_ps_requests[6]"/>
+        <net name="rx_ps_requests[5]"/>
+        <net name="rx_ps_requests[4]"/>
+        <net name="rx_ps_requests[3]"/>
+        <net name="rx_ps_requests[2]"/>
+        <net name="rx_ps_requests[1]"/>
+        <net name="rx_ps_requests[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_qualified_drops[31]"/>
+        <net name="rx_qualified_drops[30]"/>
+        <net name="rx_qualified_drops[29]"/>
+        <net name="rx_qualified_drops[28]"/>
+        <net name="rx_qualified_drops[27]"/>
+        <net name="rx_qualified_drops[26]"/>
+        <net name="rx_qualified_drops[25]"/>
+        <net name="rx_qualified_drops[24]"/>
+        <net name="rx_qualified_drops[23]"/>
+        <net name="rx_qualified_drops[22]"/>
+        <net name="rx_qualified_drops[21]"/>
+        <net name="rx_qualified_drops[20]"/>
+        <net name="rx_qualified_drops[19]"/>
+        <net name="rx_qualified_drops[18]"/>
+        <net name="rx_qualified_drops[17]"/>
+        <net name="rx_qualified_drops[16]"/>
+        <net name="rx_qualified_drops[15]"/>
+        <net name="rx_qualified_drops[14]"/>
+        <net name="rx_qualified_drops[13]"/>
+        <net name="rx_qualified_drops[12]"/>
+        <net name="rx_qualified_drops[11]"/>
+        <net name="rx_qualified_drops[10]"/>
+        <net name="rx_qualified_drops[9]"/>
+        <net name="rx_qualified_drops[8]"/>
+        <net name="rx_qualified_drops[7]"/>
+        <net name="rx_qualified_drops[6]"/>
+        <net name="rx_qualified_drops[5]"/>
+        <net name="rx_qualified_drops[4]"/>
+        <net name="rx_qualified_drops[3]"/>
+        <net name="rx_qualified_drops[2]"/>
+        <net name="rx_qualified_drops[1]"/>
+        <net name="rx_qualified_drops[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_qualified_entries[31]"/>
+        <net name="rx_qualified_entries[30]"/>
+        <net name="rx_qualified_entries[29]"/>
+        <net name="rx_qualified_entries[28]"/>
+        <net name="rx_qualified_entries[27]"/>
+        <net name="rx_qualified_entries[26]"/>
+        <net name="rx_qualified_entries[25]"/>
+        <net name="rx_qualified_entries[24]"/>
+        <net name="rx_qualified_entries[23]"/>
+        <net name="rx_qualified_entries[22]"/>
+        <net name="rx_qualified_entries[21]"/>
+        <net name="rx_qualified_entries[20]"/>
+        <net name="rx_qualified_entries[19]"/>
+        <net name="rx_qualified_entries[18]"/>
+        <net name="rx_qualified_entries[17]"/>
+        <net name="rx_qualified_entries[16]"/>
+        <net name="rx_qualified_entries[15]"/>
+        <net name="rx_qualified_entries[14]"/>
+        <net name="rx_qualified_entries[13]"/>
+        <net name="rx_qualified_entries[12]"/>
+        <net name="rx_qualified_entries[11]"/>
+        <net name="rx_qualified_entries[10]"/>
+        <net name="rx_qualified_entries[9]"/>
+        <net name="rx_qualified_entries[8]"/>
+        <net name="rx_qualified_entries[7]"/>
+        <net name="rx_qualified_entries[6]"/>
+        <net name="rx_qualified_entries[5]"/>
+        <net name="rx_qualified_entries[4]"/>
+        <net name="rx_qualified_entries[3]"/>
+        <net name="rx_qualified_entries[2]"/>
+        <net name="rx_qualified_entries[1]"/>
+        <net name="rx_qualified_entries[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_qualified_lock"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_raw_ticks[15]"/>
+        <net name="rx_raw_ticks[14]"/>
+        <net name="rx_raw_ticks[13]"/>
+        <net name="rx_raw_ticks[12]"/>
+        <net name="rx_raw_ticks[11]"/>
+        <net name="rx_raw_ticks[10]"/>
+        <net name="rx_raw_ticks[9]"/>
+        <net name="rx_raw_ticks[8]"/>
+        <net name="rx_raw_ticks[7]"/>
+        <net name="rx_raw_ticks[6]"/>
+        <net name="rx_raw_ticks[5]"/>
+        <net name="rx_raw_ticks[4]"/>
+        <net name="rx_raw_ticks[3]"/>
+        <net name="rx_raw_ticks[2]"/>
+        <net name="rx_raw_ticks[1]"/>
+        <net name="rx_raw_ticks[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_ref_ticks[15]"/>
+        <net name="rx_ref_ticks[14]"/>
+        <net name="rx_ref_ticks[13]"/>
+        <net name="rx_ref_ticks[12]"/>
+        <net name="rx_ref_ticks[11]"/>
+        <net name="rx_ref_ticks[10]"/>
+        <net name="rx_ref_ticks[9]"/>
+        <net name="rx_ref_ticks[8]"/>
+        <net name="rx_ref_ticks[7]"/>
+        <net name="rx_ref_ticks[6]"/>
+        <net name="rx_ref_ticks[5]"/>
+        <net name="rx_ref_ticks[4]"/>
+        <net name="rx_ref_ticks[3]"/>
+        <net name="rx_ref_ticks[2]"/>
+        <net name="rx_ref_ticks[1]"/>
+        <net name="rx_ref_ticks[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_reset_asserts[31]"/>
+        <net name="rx_reset_asserts[30]"/>
+        <net name="rx_reset_asserts[29]"/>
+        <net name="rx_reset_asserts[28]"/>
+        <net name="rx_reset_asserts[27]"/>
+        <net name="rx_reset_asserts[26]"/>
+        <net name="rx_reset_asserts[25]"/>
+        <net name="rx_reset_asserts[24]"/>
+        <net name="rx_reset_asserts[23]"/>
+        <net name="rx_reset_asserts[22]"/>
+        <net name="rx_reset_asserts[21]"/>
+        <net name="rx_reset_asserts[20]"/>
+        <net name="rx_reset_asserts[19]"/>
+        <net name="rx_reset_asserts[18]"/>
+        <net name="rx_reset_asserts[17]"/>
+        <net name="rx_reset_asserts[16]"/>
+        <net name="rx_reset_asserts[15]"/>
+        <net name="rx_reset_asserts[14]"/>
+        <net name="rx_reset_asserts[13]"/>
+        <net name="rx_reset_asserts[12]"/>
+        <net name="rx_reset_asserts[11]"/>
+        <net name="rx_reset_asserts[10]"/>
+        <net name="rx_reset_asserts[9]"/>
+        <net name="rx_reset_asserts[8]"/>
+        <net name="rx_reset_asserts[7]"/>
+        <net name="rx_reset_asserts[6]"/>
+        <net name="rx_reset_asserts[5]"/>
+        <net name="rx_reset_asserts[4]"/>
+        <net name="rx_reset_asserts[3]"/>
+        <net name="rx_reset_asserts[2]"/>
+        <net name="rx_reset_asserts[1]"/>
+        <net name="rx_reset_asserts[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_scanner_resets[31]"/>
+        <net name="rx_scanner_resets[30]"/>
+        <net name="rx_scanner_resets[29]"/>
+        <net name="rx_scanner_resets[28]"/>
+        <net name="rx_scanner_resets[27]"/>
+        <net name="rx_scanner_resets[26]"/>
+        <net name="rx_scanner_resets[25]"/>
+        <net name="rx_scanner_resets[24]"/>
+        <net name="rx_scanner_resets[23]"/>
+        <net name="rx_scanner_resets[22]"/>
+        <net name="rx_scanner_resets[21]"/>
+        <net name="rx_scanner_resets[20]"/>
+        <net name="rx_scanner_resets[19]"/>
+        <net name="rx_scanner_resets[18]"/>
+        <net name="rx_scanner_resets[17]"/>
+        <net name="rx_scanner_resets[16]"/>
+        <net name="rx_scanner_resets[15]"/>
+        <net name="rx_scanner_resets[14]"/>
+        <net name="rx_scanner_resets[13]"/>
+        <net name="rx_scanner_resets[12]"/>
+        <net name="rx_scanner_resets[11]"/>
+        <net name="rx_scanner_resets[10]"/>
+        <net name="rx_scanner_resets[9]"/>
+        <net name="rx_scanner_resets[8]"/>
+        <net name="rx_scanner_resets[7]"/>
+        <net name="rx_scanner_resets[6]"/>
+        <net name="rx_scanner_resets[5]"/>
+        <net name="rx_scanner_resets[4]"/>
+        <net name="rx_scanner_resets[3]"/>
+        <net name="rx_scanner_resets[2]"/>
+        <net name="rx_scanner_resets[1]"/>
+        <net name="rx_scanner_resets[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_scan_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="scan_state[3]"/>
+        <net name="scan_state[2]"/>
+        <net name="scan_state[1]"/>
+        <net name="scan_state[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_scan_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="selected_index[4]"/>
+        <net name="selected_index[3]"/>
+        <net name="selected_index[2]"/>
+        <net name="selected_index[1]"/>
+        <net name="selected_index[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_status_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="serializer_lock"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_scan_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="status_flags[3]"/>
+        <net name="status_flags[2]"/>
+        <net name="status_flags[1]"/>
+        <net name="status_flags[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_live_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="superseded_frames[31]"/>
+        <net name="superseded_frames[30]"/>
+        <net name="superseded_frames[29]"/>
+        <net name="superseded_frames[28]"/>
+        <net name="superseded_frames[27]"/>
+        <net name="superseded_frames[26]"/>
+        <net name="superseded_frames[25]"/>
+        <net name="superseded_frames[24]"/>
+        <net name="superseded_frames[23]"/>
+        <net name="superseded_frames[22]"/>
+        <net name="superseded_frames[21]"/>
+        <net name="superseded_frames[20]"/>
+        <net name="superseded_frames[19]"/>
+        <net name="superseded_frames[18]"/>
+        <net name="superseded_frames[17]"/>
+        <net name="superseded_frames[16]"/>
+        <net name="superseded_frames[15]"/>
+        <net name="superseded_frames[14]"/>
+        <net name="superseded_frames[13]"/>
+        <net name="superseded_frames[12]"/>
+        <net name="superseded_frames[11]"/>
+        <net name="superseded_frames[10]"/>
+        <net name="superseded_frames[9]"/>
+        <net name="superseded_frames[8]"/>
+        <net name="superseded_frames[7]"/>
+        <net name="superseded_frames[6]"/>
+        <net name="superseded_frames[5]"/>
+        <net name="superseded_frames[4]"/>
+        <net name="superseded_frames[3]"/>
+        <net name="superseded_frames[2]"/>
+        <net name="superseded_frames[1]"/>
+        <net name="superseded_frames[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="hw_vio_2"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="sys_reset_released"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="hw_vio_1"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="test_state[2]"/>
+        <net name="test_state[1]"/>
+        <net name="test_state[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_status_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="tx_alive"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_status_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="tx_fail"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_tx_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="tx_fault_code[2]"/>
+        <net name="tx_fault_code[1]"/>
+        <net name="tx_fault_code[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_tx_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="tx_frames[31]"/>
+        <net name="tx_frames[30]"/>
+        <net name="tx_frames[29]"/>
+        <net name="tx_frames[28]"/>
+        <net name="tx_frames[27]"/>
+        <net name="tx_frames[26]"/>
+        <net name="tx_frames[25]"/>
+        <net name="tx_frames[24]"/>
+        <net name="tx_frames[23]"/>
+        <net name="tx_frames[22]"/>
+        <net name="tx_frames[21]"/>
+        <net name="tx_frames[20]"/>
+        <net name="tx_frames[19]"/>
+        <net name="tx_frames[18]"/>
+        <net name="tx_frames[17]"/>
+        <net name="tx_frames[16]"/>
+        <net name="tx_frames[15]"/>
+        <net name="tx_frames[14]"/>
+        <net name="tx_frames[13]"/>
+        <net name="tx_frames[12]"/>
+        <net name="tx_frames[11]"/>
+        <net name="tx_frames[10]"/>
+        <net name="tx_frames[9]"/>
+        <net name="tx_frames[8]"/>
+        <net name="tx_frames[7]"/>
+        <net name="tx_frames[6]"/>
+        <net name="tx_frames[5]"/>
+        <net name="tx_frames[4]"/>
+        <net name="tx_frames[3]"/>
+        <net name="tx_frames[2]"/>
+        <net name="tx_frames[1]"/>
+        <net name="tx_frames[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_status_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="tx_mmcm_ok"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_status_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="tx_ready_status"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_tx_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="tx_underruns[31]"/>
+        <net name="tx_underruns[30]"/>
+        <net name="tx_underruns[29]"/>
+        <net name="tx_underruns[28]"/>
+        <net name="tx_underruns[27]"/>
+        <net name="tx_underruns[26]"/>
+        <net name="tx_underruns[25]"/>
+        <net name="tx_underruns[24]"/>
+        <net name="tx_underruns[23]"/>
+        <net name="tx_underruns[22]"/>
+        <net name="tx_underruns[21]"/>
+        <net name="tx_underruns[20]"/>
+        <net name="tx_underruns[19]"/>
+        <net name="tx_underruns[18]"/>
+        <net name="tx_underruns[17]"/>
+        <net name="tx_underruns[16]"/>
+        <net name="tx_underruns[15]"/>
+        <net name="tx_underruns[14]"/>
+        <net name="tx_underruns[13]"/>
+        <net name="tx_underruns[12]"/>
+        <net name="tx_underruns[11]"/>
+        <net name="tx_underruns[10]"/>
+        <net name="tx_underruns[9]"/>
+        <net name="tx_underruns[8]"/>
+        <net name="tx_underruns[7]"/>
+        <net name="tx_underruns[6]"/>
+        <net name="tx_underruns[5]"/>
+        <net name="tx_underruns[4]"/>
+        <net name="tx_underruns[3]"/>
+        <net name="tx_underruns[2]"/>
+        <net name="tx_underruns[1]"/>
+        <net name="tx_underruns[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_status_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="ui_alive"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_status_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="ui_reset_active"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_scan_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="valid_mask[20]"/>
+        <net name="valid_mask[19]"/>
+        <net name="valid_mask[18]"/>
+        <net name="valid_mask[17]"/>
+        <net name="valid_mask[16]"/>
+        <net name="valid_mask[15]"/>
+        <net name="valid_mask[14]"/>
+        <net name="valid_mask[13]"/>
+        <net name="valid_mask[12]"/>
+        <net name="valid_mask[11]"/>
+        <net name="valid_mask[10]"/>
+        <net name="valid_mask[9]"/>
+        <net name="valid_mask[8]"/>
+        <net name="valid_mask[7]"/>
+        <net name="valid_mask[6]"/>
+        <net name="valid_mask[5]"/>
+        <net name="valid_mask[4]"/>
+        <net name="valid_mask[3]"/>
+        <net name="valid_mask[2]"/>
+        <net name="valid_mask[1]"/>
+        <net name="valid_mask[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="hw_vio_1"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="verify_cycles[39]"/>
+        <net name="verify_cycles[38]"/>
+        <net name="verify_cycles[37]"/>
+        <net name="verify_cycles[36]"/>
+        <net name="verify_cycles[35]"/>
+        <net name="verify_cycles[34]"/>
+        <net name="verify_cycles[33]"/>
+        <net name="verify_cycles[32]"/>
+        <net name="verify_cycles[31]"/>
+        <net name="verify_cycles[30]"/>
+        <net name="verify_cycles[29]"/>
+        <net name="verify_cycles[28]"/>
+        <net name="verify_cycles[27]"/>
+        <net name="verify_cycles[26]"/>
+        <net name="verify_cycles[25]"/>
+        <net name="verify_cycles[24]"/>
+        <net name="verify_cycles[23]"/>
+        <net name="verify_cycles[22]"/>
+        <net name="verify_cycles[21]"/>
+        <net name="verify_cycles[20]"/>
+        <net name="verify_cycles[19]"/>
+        <net name="verify_cycles[18]"/>
+        <net name="verify_cycles[17]"/>
+        <net name="verify_cycles[16]"/>
+        <net name="verify_cycles[15]"/>
+        <net name="verify_cycles[14]"/>
+        <net name="verify_cycles[13]"/>
+        <net name="verify_cycles[12]"/>
+        <net name="verify_cycles[11]"/>
+        <net name="verify_cycles[10]"/>
+        <net name="verify_cycles[9]"/>
+        <net name="verify_cycles[8]"/>
+        <net name="verify_cycles[7]"/>
+        <net name="verify_cycles[6]"/>
+        <net name="verify_cycles[5]"/>
+        <net name="verify_cycles[4]"/>
+        <net name="verify_cycles[3]"/>
+        <net name="verify_cycles[2]"/>
+        <net name="verify_cycles[1]"/>
+        <net name="verify_cycles[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="hw_vio_1"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="worst_mixed_cycles[39]"/>
+        <net name="worst_mixed_cycles[38]"/>
+        <net name="worst_mixed_cycles[37]"/>
+        <net name="worst_mixed_cycles[36]"/>
+        <net name="worst_mixed_cycles[35]"/>
+        <net name="worst_mixed_cycles[34]"/>
+        <net name="worst_mixed_cycles[33]"/>
+        <net name="worst_mixed_cycles[32]"/>
+        <net name="worst_mixed_cycles[31]"/>
+        <net name="worst_mixed_cycles[30]"/>
+        <net name="worst_mixed_cycles[29]"/>
+        <net name="worst_mixed_cycles[28]"/>
+        <net name="worst_mixed_cycles[27]"/>
+        <net name="worst_mixed_cycles[26]"/>
+        <net name="worst_mixed_cycles[25]"/>
+        <net name="worst_mixed_cycles[24]"/>
+        <net name="worst_mixed_cycles[23]"/>
+        <net name="worst_mixed_cycles[22]"/>
+        <net name="worst_mixed_cycles[21]"/>
+        <net name="worst_mixed_cycles[20]"/>
+        <net name="worst_mixed_cycles[19]"/>
+        <net name="worst_mixed_cycles[18]"/>
+        <net name="worst_mixed_cycles[17]"/>
+        <net name="worst_mixed_cycles[16]"/>
+        <net name="worst_mixed_cycles[15]"/>
+        <net name="worst_mixed_cycles[14]"/>
+        <net name="worst_mixed_cycles[13]"/>
+        <net name="worst_mixed_cycles[12]"/>
+        <net name="worst_mixed_cycles[11]"/>
+        <net name="worst_mixed_cycles[10]"/>
+        <net name="worst_mixed_cycles[9]"/>
+        <net name="worst_mixed_cycles[8]"/>
+        <net name="worst_mixed_cycles[7]"/>
+        <net name="worst_mixed_cycles[6]"/>
+        <net name="worst_mixed_cycles[5]"/>
+        <net name="worst_mixed_cycles[4]"/>
+        <net name="worst_mixed_cycles[3]"/>
+        <net name="worst_mixed_cycles[2]"/>
+        <net name="worst_mixed_cycles[1]"/>
+        <net name="worst_mixed_cycles[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="net" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="hw_vio_1"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="written_bursts[26]"/>
+        <net name="written_bursts[25]"/>
+        <net name="written_bursts[24]"/>
+        <net name="written_bursts[23]"/>
+        <net name="written_bursts[22]"/>
+        <net name="written_bursts[21]"/>
+        <net name="written_bursts[20]"/>
+        <net name="written_bursts[19]"/>
+        <net name="written_bursts[18]"/>
+        <net name="written_bursts[17]"/>
+        <net name="written_bursts[16]"/>
+        <net name="written_bursts[15]"/>
+        <net name="written_bursts[14]"/>
+        <net name="written_bursts[13]"/>
+        <net name="written_bursts[12]"/>
+        <net name="written_bursts[11]"/>
+        <net name="written_bursts[10]"/>
+        <net name="written_bursts[9]"/>
+        <net name="written_bursts[8]"/>
+        <net name="written_bursts[7]"/>
+        <net name="written_bursts[6]"/>
+        <net name="written_bursts[5]"/>
+        <net name="written_bursts[4]"/>
+        <net name="written_bursts[3]"/>
+        <net name="written_bursts[2]"/>
+        <net name="written_bursts[1]"/>
+        <net name="written_bursts[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_input" busType="bus" source="netlist" spec="VIO_INPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="ACTIVITY_PERSISTENCE" value="SHORT"/>
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_scan_vio"/>
+        <Option Id="INPUT_VALUE_RADIX" value="HEX"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="y_crc_errors[31]"/>
+        <net name="y_crc_errors[30]"/>
+        <net name="y_crc_errors[29]"/>
+        <net name="y_crc_errors[28]"/>
+        <net name="y_crc_errors[27]"/>
+        <net name="y_crc_errors[26]"/>
+        <net name="y_crc_errors[25]"/>
+        <net name="y_crc_errors[24]"/>
+        <net name="y_crc_errors[23]"/>
+        <net name="y_crc_errors[22]"/>
+        <net name="y_crc_errors[21]"/>
+        <net name="y_crc_errors[20]"/>
+        <net name="y_crc_errors[19]"/>
+        <net name="y_crc_errors[18]"/>
+        <net name="y_crc_errors[17]"/>
+        <net name="y_crc_errors[16]"/>
+        <net name="y_crc_errors[15]"/>
+        <net name="y_crc_errors[14]"/>
+        <net name="y_crc_errors[13]"/>
+        <net name="y_crc_errors[12]"/>
+        <net name="y_crc_errors[11]"/>
+        <net name="y_crc_errors[10]"/>
+        <net name="y_crc_errors[9]"/>
+        <net name="y_crc_errors[8]"/>
+        <net name="y_crc_errors[7]"/>
+        <net name="y_crc_errors[6]"/>
+        <net name="y_crc_errors[5]"/>
+        <net name="y_crc_errors[4]"/>
+        <net name="y_crc_errors[3]"/>
+        <net name="y_crc_errors[2]"/>
+        <net name="y_crc_errors[1]"/>
+        <net name="y_crc_errors[0]"/>
+      </nets>
+    </probe>
+    <probe type="vio_output" busType="net" source="netlist" spec="VIO_OUTPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="OUTPUT_VALUE" value="0"/>
+        <Option Id="OUTPUT_VALUE_RADIX" value="BINARY"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_bypass_external"/>
+      </nets>
+    </probe>
+    <probe type="vio_output" busType="net" source="netlist" spec="VIO_OUTPUT_V2_RT">
+      <probeOptions Id="DebugProbeParams">
+        <Option Id="DISPLAY_HINT" value=""/>
+        <Option Id="DISPLAY_VISIBILITY" value=""/>
+        <Option Id="HW_VIO" value="u_rx_mmcm_vio"/>
+        <Option Id="NAME.CUSTOM" value=""/>
+        <Option Id="NAME.SELECT" value="Long"/>
+        <Option Id="OUTPUT_VALUE" value="0"/>
+        <Option Id="OUTPUT_VALUE_RADIX" value="BINARY"/>
+        <Option Id="SOURCE" value="netlist"/>
+      </probeOptions>
+      <nets>
+        <net name="rx_force_hold"/>
+      </nets>
+    </probe>
+  </probeset>
+</hwsession>

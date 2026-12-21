@@ -1,0 +1,570 @@
+
+*** Running vivado
+    with args -log sdi_rx_crc_top.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source sdi_rx_crc_top.tcl
+
+
+****** Vivado v2019.1 (64-bit)
+  **** SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+  **** IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+source sdi_rx_crc_top.tcl -notrace
+Command: synth_design -top sdi_rx_crc_top -part xc7a35tcsg324-2
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcsg324-2
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 16872 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 741.941 ; gain = 178.930
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'sdi_rx_crc_top' [D:/FPGA/sdi_rx_crc_v2/sdi_rx_crc_top.v:1]
+	Parameter WITH_VIO bound to: 1 - type: integer 
+	Parameter PHASE_DEG bound to: 0 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'IBUFDS' [D:/Xilinx/Vivado/2019.1/scripts/rt/data/unisim_comp.v:32871]
+	Parameter CAPACITANCE bound to: DONT_CARE - type: string 
+	Parameter DIFF_TERM bound to: FALSE - type: string 
+	Parameter DQS_BIAS bound to: FALSE - type: string 
+	Parameter IBUF_DELAY_VALUE bound to: 0 - type: string 
+	Parameter IBUF_LOW_PWR bound to: TRUE - type: string 
+	Parameter IFD_DELAY_VALUE bound to: AUTO - type: string 
+	Parameter IOSTANDARD bound to: LVDS_25 - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'IBUFDS' (1#1) [D:/Xilinx/Vivado/2019.1/scripts/rt/data/unisim_comp.v:32871]
+INFO: [Synth 8-6157] synthesizing module 'IDDR' [D:/Xilinx/Vivado/2019.1/scripts/rt/data/unisim_comp.v:34811]
+	Parameter DDR_CLK_EDGE bound to: SAME_EDGE_PIPELINED - type: string 
+	Parameter INIT_Q1 bound to: 1'b0 
+	Parameter INIT_Q2 bound to: 1'b0 
+	Parameter IS_C_INVERTED bound to: 1'b0 
+	Parameter IS_D_INVERTED bound to: 1'b0 
+	Parameter SRTYPE bound to: SYNC - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'IDDR' (2#1) [D:/Xilinx/Vivado/2019.1/scripts/rt/data/unisim_comp.v:34811]
+INFO: [Synth 8-5534] Detected attribute (* ASYNC_REG = "TRUE" *) [D:/FPGA/sdi_rx_crc_v2/sdi_rx_crc_top.v:60]
+WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [D:/FPGA/sdi_rx_crc_v2/sdi_rx_crc_top.v:74]
+INFO: [Synth 8-6157] synthesizing module 'crc_vio' [D:/FPGA/sdi_rx_crc_v2/vivado_project/sdi_rx_crc_v2.runs/synth_1/.Xil/Vivado-6780-ParsaMalekpour/realtime/crc_vio_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'crc_vio' (3#1) [D:/FPGA/sdi_rx_crc_v2/vivado_project/sdi_rx_crc_v2.runs/synth_1/.Xil/Vivado-6780-ParsaMalekpour/realtime/crc_vio_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'STARTUPE2' [D:/Xilinx/Vivado/2019.1/scripts/rt/data/unisim_comp.v:77870]
+	Parameter PROG_USR bound to: FALSE - type: string 
+	Parameter SIM_CCLK_FREQ bound to: 0.000000 - type: float 
+INFO: [Synth 8-6155] done synthesizing module 'STARTUPE2' (4#1) [D:/Xilinx/Vivado/2019.1/scripts/rt/data/unisim_comp.v:77870]
+INFO: [Synth 8-6157] synthesizing module 'BUFG' [D:/Xilinx/Vivado/2019.1/scripts/rt/data/unisim_comp.v:1075]
+INFO: [Synth 8-6155] done synthesizing module 'BUFG' (5#1) [D:/Xilinx/Vivado/2019.1/scripts/rt/data/unisim_comp.v:1075]
+INFO: [Synth 8-6157] synthesizing module 'MMCME2_BASE' [D:/Xilinx/Vivado/2019.1/scripts/rt/data/unisim_comp.v:39933]
+	Parameter BANDWIDTH bound to: OPTIMIZED - type: string 
+	Parameter CLKFBOUT_MULT_F bound to: 3.000000 - type: float 
+	Parameter CLKFBOUT_PHASE bound to: 0.000000 - type: float 
+	Parameter CLKIN1_PERIOD bound to: 3.367003 - type: float 
+	Parameter CLKOUT0_DIVIDE_F bound to: 3.000000 - type: float 
+	Parameter CLKOUT0_DUTY_CYCLE bound to: 0.500000 - type: float 
+	Parameter CLKOUT0_PHASE bound to: 0.000000 - type: float 
+	Parameter CLKOUT1_DIVIDE bound to: 6 - type: integer 
+	Parameter CLKOUT1_DUTY_CYCLE bound to: 0.500000 - type: float 
+	Parameter CLKOUT1_PHASE bound to: 0.000000 - type: float 
+	Parameter CLKOUT2_DIVIDE bound to: 1 - type: integer 
+	Parameter CLKOUT2_DUTY_CYCLE bound to: 0.500000 - type: float 
+	Parameter CLKOUT2_PHASE bound to: 0.000000 - type: float 
+	Parameter CLKOUT3_DIVIDE bound to: 1 - type: integer 
+	Parameter CLKOUT3_DUTY_CYCLE bound to: 0.500000 - type: float 
+	Parameter CLKOUT3_PHASE bound to: 0.000000 - type: float 
+	Parameter CLKOUT4_CASCADE bound to: FALSE - type: string 
+	Parameter CLKOUT4_DIVIDE bound to: 1 - type: integer 
+	Parameter CLKOUT4_DUTY_CYCLE bound to: 0.500000 - type: float 
+	Parameter CLKOUT4_PHASE bound to: 0.000000 - type: float 
+	Parameter CLKOUT5_DIVIDE bound to: 1 - type: integer 
+	Parameter CLKOUT5_DUTY_CYCLE bound to: 0.500000 - type: float 
+	Parameter CLKOUT5_PHASE bound to: 0.000000 - type: float 
+	Parameter CLKOUT6_DIVIDE bound to: 1 - type: integer 
+	Parameter CLKOUT6_DUTY_CYCLE bound to: 0.500000 - type: float 
+	Parameter CLKOUT6_PHASE bound to: 0.000000 - type: float 
+	Parameter DIVCLK_DIVIDE bound to: 1 - type: integer 
+	Parameter REF_JITTER1 bound to: 0.010000 - type: float 
+	Parameter STARTUP_WAIT bound to: FALSE - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'MMCME2_BASE' (6#1) [D:/Xilinx/Vivado/2019.1/scripts/rt/data/unisim_comp.v:39933]
+WARNING: [Synth 8-7023] instance 'u_rxmmcm' of module 'MMCME2_BASE' has 18 connections declared, but only 8 given [D:/FPGA/sdi_rx_crc_v2/sdi_rx_crc_top.v:30]
+INFO: [Synth 8-6157] synthesizing module 'rx_probe20' [D:/FPGA/sdi_rx_crc_v2/rx_probe20.v:1]
+INFO: [Synth 8-6157] synthesizing module 'hd_align20' [D:/FPGA/sdi_rx_crc_v2/hd_align20.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'hd_align20' (7#1) [D:/FPGA/sdi_rx_crc_v2/hd_align20.v:2]
+INFO: [Synth 8-6157] synthesizing module 'line_crc20' [D:/FPGA/sdi_rx_crc_v2/line_crc20.v:4]
+INFO: [Synth 8-6157] synthesizing module 'crc18_split' [D:/FPGA/sdi_rx_crc_v2/crc18_split.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'crc18_split' (8#1) [D:/FPGA/sdi_rx_crc_v2/crc18_split.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'line_crc20' (9#1) [D:/FPGA/sdi_rx_crc_v2/line_crc20.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'rx_probe20' (10#1) [D:/FPGA/sdi_rx_crc_v2/rx_probe20.v:1]
+INFO: [Synth 8-6157] synthesizing module 'status_monitor' [D:/FPGA/sdi_rx_crc_v2/status_monitor.v:3]
+	Parameter RESET_BIT bound to: 23 - type: integer 
+	Parameter SETTLE_BIT bound to: 26 - type: integer 
+	Parameter WINDOW_BIT bound to: 23 - type: integer 
+	Parameter FAST_BIT bound to: 22 - type: integer 
+	Parameter SLOW_BIT bound to: 25 - type: integer 
+INFO: [Synth 8-5534] Detected attribute (* ASYNC_REG = "TRUE" *) [D:/FPGA/sdi_rx_crc_v2/status_monitor.v:23]
+INFO: [Synth 8-5534] Detected attribute (* ASYNC_REG = "TRUE" *) [D:/FPGA/sdi_rx_crc_v2/status_monitor.v:24]
+INFO: [Synth 8-6155] done synthesizing module 'status_monitor' (11#1) [D:/FPGA/sdi_rx_crc_v2/status_monitor.v:3]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'u_status'. This will prevent further optimization [D:/FPGA/sdi_rx_crc_v2/sdi_rx_crc_top.v:69]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'debug_vio.u_crc_vio'. This will prevent further optimization [D:/FPGA/sdi_rx_crc_v2/sdi_rx_crc_top.v:74]
+INFO: [Synth 8-6155] done synthesizing module 'sdi_rx_crc_top' (12#1) [D:/FPGA/sdi_rx_crc_v2/sdi_rx_crc_top.v:1]
+WARNING: [Synth 8-3917] design sdi_rx_crc_top has port ser_reset_n driven by constant 0
+WARNING: [Synth 8-3917] design sdi_rx_crc_top has port des_cs driven by constant 0
+WARNING: [Synth 8-3917] design sdi_rx_crc_top has port ser_cs driven by constant 0
+WARNING: [Synth 8-3917] design sdi_rx_crc_top has port sfp_tx_dis_ctrl driven by constant 0
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 805.574 ; gain = 242.562
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 805.574 ; gain = 242.562
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 805.574 ; gain = 242.562
+---------------------------------------------------------------------------------
+INFO: [Netlist 29-17] Analyzing 13 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [d:/FPGA/sdi_rx_crc_v2/vivado_project/sdi_rx_crc_v2.srcs/sources_1/ip/crc_vio/crc_vio/crc_vio_in_context.xdc] for cell 'debug_vio.u_crc_vio'
+Finished Parsing XDC File [d:/FPGA/sdi_rx_crc_v2/vivado_project/sdi_rx_crc_v2.srcs/sources_1/ip/crc_vio/crc_vio/crc_vio_in_context.xdc] for cell 'debug_vio.u_crc_vio'
+Parsing XDC File [D:/FPGA/sdi_rx_crc_v2/board.xdc]
+WARNING: [Vivado 12-2489] -delay contains time 1.033500 which will be rounded to 1.034 to ensure it is an integer multiple of 1 picosecond [D:/FPGA/sdi_rx_crc_v2/board.xdc:24]
+WARNING: [Vivado 12-2489] -delay contains time 1.033500 which will be rounded to 1.034 to ensure it is an integer multiple of 1 picosecond [D:/FPGA/sdi_rx_crc_v2/board.xdc:26]
+INFO: [Timing 38-2] Deriving generated clocks [D:/FPGA/sdi_rx_crc_v2/board.xdc:37]
+Finished Parsing XDC File [D:/FPGA/sdi_rx_crc_v2/board.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/FPGA/sdi_rx_crc_v2/board.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/sdi_rx_crc_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/sdi_rx_crc_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 943.730 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1 instances were transformed.
+  MMCME2_BASE => MMCME2_ADV: 1 instances
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 943.730 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 943.730 ; gain = 380.719
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcsg324-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 943.730 ; gain = 380.719
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property DONT_TOUCH = true for \debug_vio.u_crc_vio . (constraint file  auto generated constraint, line ).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 943.730 ; gain = 380.719
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 943.730 ; gain = 380.719
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     12 Bit       Adders := 2     
+	   2 Input      4 Bit       Adders := 2     
+	   2 Input      2 Bit       Adders := 2     
++---XORs : 
+	   2 Input     18 Bit         XORs := 4     
+	   2 Input     11 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 176   
+	   4 Input      1 Bit         XORs := 20    
+	   3 Input      1 Bit         XORs := 10    
+	   6 Input      1 Bit         XORs := 6     
+	   5 Input      1 Bit         XORs := 10    
++---XORs : 
+	               28 Bit    Wide XORs := 84    
++---Registers : 
+	              100 Bit    Registers := 2     
+	               39 Bit    Registers := 2     
+	               20 Bit    Registers := 3     
+	               18 Bit    Registers := 4     
+	               12 Bit    Registers := 2     
+	               11 Bit    Registers := 3     
+	               10 Bit    Registers := 4     
+	                5 Bit    Registers := 4     
+	                4 Bit    Registers := 2     
+	                2 Bit    Registers := 5     
+	                1 Bit    Registers := 145   
++---Muxes : 
+	   2 Input     18 Bit        Muxes := 4     
+	   2 Input     12 Bit        Muxes := 2     
+	   2 Input      5 Bit        Muxes := 16    
+	   2 Input      1 Bit        Muxes := 45    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module sdi_rx_crc_top 
+Detailed RTL Component Info : 
++---Registers : 
+	               20 Bit    Registers := 1     
+	               10 Bit    Registers := 2     
+	                2 Bit    Registers := 1     
+Module hd_align20 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      4 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 88    
+	   4 Input      1 Bit         XORs := 10    
+	   3 Input      1 Bit         XORs := 5     
+	   6 Input      1 Bit         XORs := 3     
+	   5 Input      1 Bit         XORs := 5     
++---Registers : 
+	              100 Bit    Registers := 1     
+	               39 Bit    Registers := 1     
+	               20 Bit    Registers := 1     
+	               10 Bit    Registers := 1     
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 64    
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 4     
+Module crc18_split 
+Detailed RTL Component Info : 
++---XORs : 
+	               28 Bit    Wide XORs := 21    
+Module line_crc20 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     12 Bit       Adders := 1     
+	   2 Input      2 Bit       Adders := 1     
++---XORs : 
+	   2 Input     18 Bit         XORs := 2     
++---Registers : 
+	               18 Bit    Registers := 2     
+	               12 Bit    Registers := 1     
+	                5 Bit    Registers := 1     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 6     
++---Muxes : 
+	   2 Input     18 Bit        Muxes := 2     
+	   2 Input     12 Bit        Muxes := 1     
+	   2 Input      5 Bit        Muxes := 8     
+	   2 Input      1 Bit        Muxes := 17    
+Module status_monitor 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input     11 Bit         XORs := 1     
++---Registers : 
+	               11 Bit    Registers := 3     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 5     
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 3     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+WARNING: [Synth 8-3917] design sdi_rx_crc_top has port ser_reset_n driven by constant 0
+WARNING: [Synth 8-3917] design sdi_rx_crc_top has port des_cs driven by constant 0
+WARNING: [Synth 8-3917] design sdi_rx_crc_top has port ser_cs driven by constant 0
+WARNING: [Synth 8-3917] design sdi_rx_crc_top has port sfp_tx_dis_ctrl driven by constant 0
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/previous_reg[8]' (FD) to 'u_probe/u_a1/previous_reg[6]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/previous_reg[3]' (FD) to 'u_probe/u_a1/previous_reg[1]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/previous_reg[7]' (FD) to 'u_probe/u_a1/previous_reg[7]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/previous_reg[6]' (FD) to 'u_probe/u_a1/previous_reg[8]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/previous_reg[2]' (FD) to 'u_probe/u_a1/previous_reg[2]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/previous_reg[0]' (FD) to 'u_probe/u_a1/previous_reg[4]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/previous_reg[1]' (FD) to 'u_probe/u_a1/previous_reg[3]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/previous_reg[4]' (FD) to 'u_probe/u_a1/previous_reg[0]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/previous_reg[5]' (FD) to 'u_probe/u_a1/previous_reg[9]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/previous_reg[9]' (FD) to 'u_probe/u_a1/previous_reg[5]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[62]' (FD) to 'u_probe/u_a0/candidates_reg[22]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[72]' (FD) to 'u_probe/u_a0/candidates_reg[32]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[61]' (FD) to 'u_probe/u_a0/candidates_reg[21]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[71]' (FD) to 'u_probe/u_a0/candidates_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[60]' (FD) to 'u_probe/u_a0/candidates_reg[20]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[70]' (FD) to 'u_probe/u_a0/candidates_reg[30]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[58]' (FD) to 'u_probe/u_a0/candidates_reg[18]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[40]' (FD) to 'u_probe/u_a0/candidates_reg[0]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[41]' (FD) to 'u_probe/u_a0/candidates_reg[1]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[42]' (FD) to 'u_probe/u_a0/candidates_reg[2]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[43]' (FD) to 'u_probe/u_a0/candidates_reg[3]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[44]' (FD) to 'u_probe/u_a0/candidates_reg[4]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[45]' (FD) to 'u_probe/u_a0/candidates_reg[5]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[46]' (FD) to 'u_probe/u_a0/candidates_reg[6]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[47]' (FD) to 'u_probe/u_a0/candidates_reg[7]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[48]' (FD) to 'u_probe/u_a0/candidates_reg[8]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[49]' (FD) to 'u_probe/u_a0/candidates_reg[9]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[50]' (FD) to 'u_probe/u_a0/candidates_reg[10]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[51]' (FD) to 'u_probe/u_a0/candidates_reg[11]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[52]' (FD) to 'u_probe/u_a0/candidates_reg[12]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[53]' (FD) to 'u_probe/u_a0/candidates_reg[13]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[54]' (FD) to 'u_probe/u_a0/candidates_reg[14]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[55]' (FD) to 'u_probe/u_a0/candidates_reg[15]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[56]' (FD) to 'u_probe/u_a0/candidates_reg[16]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[57]' (FD) to 'u_probe/u_a0/candidates_reg[17]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[59]' (FD) to 'u_probe/u_a0/candidates_reg[19]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[73]' (FD) to 'u_probe/u_a0/candidates_reg[33]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[63]' (FD) to 'u_probe/u_a0/candidates_reg[23]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[74]' (FD) to 'u_probe/u_a0/candidates_reg[34]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[64]' (FD) to 'u_probe/u_a0/candidates_reg[24]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[75]' (FD) to 'u_probe/u_a0/candidates_reg[35]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[65]' (FD) to 'u_probe/u_a0/candidates_reg[25]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[76]' (FD) to 'u_probe/u_a0/candidates_reg[36]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[77]' (FD) to 'u_probe/u_a0/candidates_reg[37]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[67]' (FD) to 'u_probe/u_a0/candidates_reg[27]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[78]' (FD) to 'u_probe/u_a0/candidates_reg[38]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[68]' (FD) to 'u_probe/u_a0/candidates_reg[28]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[69]' (FD) to 'u_probe/u_a0/candidates_reg[29]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a0/history_reg[66]' (FD) to 'u_probe/u_a0/candidates_reg[26]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[62]' (FD) to 'u_probe/u_a1/candidates_reg[22]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[72]' (FD) to 'u_probe/u_a1/candidates_reg[32]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[61]' (FD) to 'u_probe/u_a1/candidates_reg[21]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[71]' (FD) to 'u_probe/u_a1/candidates_reg[31]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[60]' (FD) to 'u_probe/u_a1/candidates_reg[20]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[70]' (FD) to 'u_probe/u_a1/candidates_reg[30]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[58]' (FD) to 'u_probe/u_a1/candidates_reg[18]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[40]' (FD) to 'u_probe/u_a1/candidates_reg[0]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[41]' (FD) to 'u_probe/u_a1/candidates_reg[1]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[42]' (FD) to 'u_probe/u_a1/candidates_reg[2]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[43]' (FD) to 'u_probe/u_a1/candidates_reg[3]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[44]' (FD) to 'u_probe/u_a1/candidates_reg[4]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[45]' (FD) to 'u_probe/u_a1/candidates_reg[5]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[46]' (FD) to 'u_probe/u_a1/candidates_reg[6]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[47]' (FD) to 'u_probe/u_a1/candidates_reg[7]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[48]' (FD) to 'u_probe/u_a1/candidates_reg[8]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[49]' (FD) to 'u_probe/u_a1/candidates_reg[9]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[50]' (FD) to 'u_probe/u_a1/candidates_reg[10]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[51]' (FD) to 'u_probe/u_a1/candidates_reg[11]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[52]' (FD) to 'u_probe/u_a1/candidates_reg[12]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[53]' (FD) to 'u_probe/u_a1/candidates_reg[13]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[54]' (FD) to 'u_probe/u_a1/candidates_reg[14]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[55]' (FD) to 'u_probe/u_a1/candidates_reg[15]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[56]' (FD) to 'u_probe/u_a1/candidates_reg[16]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[57]' (FD) to 'u_probe/u_a1/candidates_reg[17]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[59]' (FD) to 'u_probe/u_a1/candidates_reg[19]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[73]' (FD) to 'u_probe/u_a1/candidates_reg[33]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[63]' (FD) to 'u_probe/u_a1/candidates_reg[23]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[74]' (FD) to 'u_probe/u_a1/candidates_reg[34]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[64]' (FD) to 'u_probe/u_a1/candidates_reg[24]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[75]' (FD) to 'u_probe/u_a1/candidates_reg[35]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[65]' (FD) to 'u_probe/u_a1/candidates_reg[25]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[76]' (FD) to 'u_probe/u_a1/candidates_reg[36]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[77]' (FD) to 'u_probe/u_a1/candidates_reg[37]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[67]' (FD) to 'u_probe/u_a1/candidates_reg[27]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[78]' (FD) to 'u_probe/u_a1/candidates_reg[38]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[68]' (FD) to 'u_probe/u_a1/candidates_reg[28]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[69]' (FD) to 'u_probe/u_a1/candidates_reg[29]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_a1/history_reg[66]' (FD) to 'u_probe/u_a1/candidates_reg[26]'
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 943.730 ; gain = 380.719
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 943.730 ; gain = 380.719
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 943.730 ; gain = 380.719
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:24 ; elapsed = 00:00:26 . Memory (MB): peak = 952.293 ; gain = 389.281
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 957.121 ; gain = 394.109
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 957.121 ; gain = 394.109
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 957.121 ; gain = 394.109
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 957.121 ; gain = 394.109
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 957.121 ; gain = 394.109
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 957.121 ; gain = 394.109
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++---------------+------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name    | RTL Name                     | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++---------------+------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|sdi_rx_crc_top | u_probe/u_a0/history_reg[79] | 3      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|sdi_rx_crc_top | u_probe/u_a1/history_reg[79] | 3      | 1     | NO           | NO                 | YES               | 1      | 0       | 
++---------------+------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+--------------+----------+
+|      |BlackBox name |Instances |
++------+--------------+----------+
+|1     |crc_vio       |         1|
++------+--------------+----------+
+
+Report Cell Usage: 
++------+------------+------+
+|      |Cell        |Count |
++------+------------+------+
+|1     |crc_vio     |     1|
+|2     |BUFG        |     4|
+|3     |CARRY4      |   170|
+|4     |IDDR        |     5|
+|5     |LUT1        |    20|
+|6     |LUT2        |   185|
+|7     |LUT3        |    79|
+|8     |LUT4        |   180|
+|9     |LUT5        |   163|
+|10    |LUT6        |   647|
+|11    |MMCME2_BASE |     1|
+|12    |MUXF7       |     8|
+|13    |SRL16E      |     2|
+|14    |STARTUPE2   |     1|
+|15    |FDRE        |   898|
+|16    |IBUFDS      |     6|
+|17    |OBUF        |     6|
++------+------------+------+
+
+Report Instance Areas: 
++------+-----------+---------------+------+
+|      |Instance   |Module         |Cells |
++------+-----------+---------------+------+
+|1     |top        |               |  2375|
+|2     |  u_status |status_monitor |   445|
+|3     |  u_probe  |rx_probe20     |  1864|
+|4     |    u_a0   |hd_align20     |   766|
+|5     |    u_a1   |hd_align20_0   |   773|
+|6     |    u_c0   |line_crc20     |   152|
+|7     |    u_c1   |line_crc20_1   |   152|
++------+-----------+---------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 957.121 ; gain = 394.109
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 4 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:20 ; elapsed = 00:00:25 . Memory (MB): peak = 957.121 ; gain = 255.953
+Synthesis Optimization Complete : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 957.121 ; gain = 394.109
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 191 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 969.219 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1 instances were transformed.
+  MMCME2_BASE => MMCME2_ADV: 1 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+132 Infos, 12 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:30 ; elapsed = 00:00:33 . Memory (MB): peak = 969.219 ; gain = 647.527
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 969.219 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'D:/FPGA/sdi_rx_crc_v2/vivado_project/sdi_rx_crc_v2.runs/synth_1/sdi_rx_crc_top.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file sdi_rx_crc_top_utilization_synth.rpt -pb sdi_rx_crc_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 17 13:56:54 2026...

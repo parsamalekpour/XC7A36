@@ -1,0 +1,7 @@
+User-selected tested MCS: firmware/flash/known_good/v7_safe.mcs
+Companion bitstream: firmware/flash/known_good/v7_safe.bit
+Original MCS: D:/FPGA/V7_FLASH/v7_safe.mcs
+Original BIT: D:/FPGA/V7_FLASH/v7_safe.bit
+Flash S25FL256SAGBHI300, 32 MB; boot address 0.
+Cold boot verified by user with JTAG disconnected. Do not treat other_variants as proven.
+

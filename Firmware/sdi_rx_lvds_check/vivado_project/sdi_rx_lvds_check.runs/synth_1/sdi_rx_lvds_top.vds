@@ -1,0 +1,399 @@
+#-----------------------------------------------------------
+# Vivado v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Thu Dec 17 12:57:09 2026
+# Process ID: 9748
+# Current directory: D:/FPGA/sdi_rx_lvds_check/vivado_project/sdi_rx_lvds_check.runs/synth_1
+# Command line: vivado.exe -log sdi_rx_lvds_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source sdi_rx_lvds_top.tcl
+# Log file: D:/FPGA/sdi_rx_lvds_check/vivado_project/sdi_rx_lvds_check.runs/synth_1/sdi_rx_lvds_top.vds
+# Journal file: D:/FPGA/sdi_rx_lvds_check/vivado_project/sdi_rx_lvds_check.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source sdi_rx_lvds_top.tcl -notrace
+Command: synth_design -top sdi_rx_lvds_top -part xc7a35tcsg324-2
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcsg324-2
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 2156 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 726.039 ; gain = 177.590
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'sdi_rx_lvds_top' [D:/FPGA/sdi_rx_lvds_check/sdi_rx_lvds_top.v:1]
+INFO: [Synth 8-6157] synthesizing module 'IBUFDS' [D:/Xilinx/Vivado/2019.1/scripts/rt/data/unisim_comp.v:32871]
+	Parameter CAPACITANCE bound to: DONT_CARE - type: string 
+	Parameter DIFF_TERM bound to: FALSE - type: string 
+	Parameter DQS_BIAS bound to: FALSE - type: string 
+	Parameter IBUF_DELAY_VALUE bound to: 0 - type: string 
+	Parameter IBUF_LOW_PWR bound to: TRUE - type: string 
+	Parameter IFD_DELAY_VALUE bound to: AUTO - type: string 
+	Parameter IOSTANDARD bound to: LVDS_25 - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'IBUFDS' (1#1) [D:/Xilinx/Vivado/2019.1/scripts/rt/data/unisim_comp.v:32871]
+INFO: [Synth 8-6157] synthesizing module 'IDDR' [D:/Xilinx/Vivado/2019.1/scripts/rt/data/unisim_comp.v:34811]
+	Parameter DDR_CLK_EDGE bound to: SAME_EDGE_PIPELINED - type: string 
+	Parameter INIT_Q1 bound to: 1'b0 
+	Parameter INIT_Q2 bound to: 1'b0 
+	Parameter IS_C_INVERTED bound to: 1'b0 
+	Parameter IS_D_INVERTED bound to: 1'b0 
+	Parameter SRTYPE bound to: SYNC - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'IDDR' (2#1) [D:/Xilinx/Vivado/2019.1/scripts/rt/data/unisim_comp.v:34811]
+INFO: [Synth 8-6157] synthesizing module 'STARTUPE2' [D:/Xilinx/Vivado/2019.1/scripts/rt/data/unisim_comp.v:77870]
+	Parameter PROG_USR bound to: FALSE - type: string 
+	Parameter SIM_CCLK_FREQ bound to: 0.000000 - type: float 
+INFO: [Synth 8-6155] done synthesizing module 'STARTUPE2' (3#1) [D:/Xilinx/Vivado/2019.1/scripts/rt/data/unisim_comp.v:77870]
+INFO: [Synth 8-6157] synthesizing module 'BUFG' [D:/Xilinx/Vivado/2019.1/scripts/rt/data/unisim_comp.v:1075]
+INFO: [Synth 8-6155] done synthesizing module 'BUFG' (4#1) [D:/Xilinx/Vivado/2019.1/scripts/rt/data/unisim_comp.v:1075]
+INFO: [Synth 8-6157] synthesizing module 'rx_probe' [D:/FPGA/sdi_rx_lvds_check/rx_probe.v:2]
+INFO: [Synth 8-6157] synthesizing module 'trs_scan' [D:/FPGA/sdi_rx_lvds_check/trs_scan.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'trs_scan' (5#1) [D:/FPGA/sdi_rx_lvds_check/trs_scan.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'rx_probe' (6#1) [D:/FPGA/sdi_rx_lvds_check/rx_probe.v:2]
+INFO: [Synth 8-6157] synthesizing module 'status_monitor' [D:/FPGA/sdi_rx_lvds_check/status_monitor.v:3]
+	Parameter RESET_BIT bound to: 23 - type: integer 
+	Parameter SETTLE_BIT bound to: 26 - type: integer 
+	Parameter WINDOW_BIT bound to: 22 - type: integer 
+	Parameter FAST_BIT bound to: 23 - type: integer 
+	Parameter SLOW_BIT bound to: 25 - type: integer 
+INFO: [Synth 8-5534] Detected attribute (* ASYNC_REG = "TRUE" *) [D:/FPGA/sdi_rx_lvds_check/status_monitor.v:18]
+INFO: [Synth 8-6155] done synthesizing module 'status_monitor' (7#1) [D:/FPGA/sdi_rx_lvds_check/status_monitor.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'sdi_rx_lvds_top' (8#1) [D:/FPGA/sdi_rx_lvds_check/sdi_rx_lvds_top.v:1]
+WARNING: [Synth 8-3917] design sdi_rx_lvds_top has port ser_reset_n driven by constant 0
+WARNING: [Synth 8-3917] design sdi_rx_lvds_top has port des_cs driven by constant 0
+WARNING: [Synth 8-3917] design sdi_rx_lvds_top has port ser_cs driven by constant 0
+WARNING: [Synth 8-3917] design sdi_rx_lvds_top has port sfp_tx_dis_ctrl driven by constant 0
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 791.156 ; gain = 242.707
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 791.156 ; gain = 242.707
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 791.156 ; gain = 242.707
+---------------------------------------------------------------------------------
+INFO: [Netlist 29-17] Analyzing 12 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/FPGA/sdi_rx_lvds_check/board.xdc]
+Finished Parsing XDC File [D:/FPGA/sdi_rx_lvds_check/board.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/FPGA/sdi_rx_lvds_check/board.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/sdi_rx_lvds_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/sdi_rx_lvds_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 912.375 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 912.375 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 912.375 ; gain = 363.926
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcsg324-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 912.375 ; gain = 363.926
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 912.375 ; gain = 363.926
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 912.375 ; gain = 363.926
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      8 Bit       Adders := 5     
+	   2 Input      4 Bit       Adders := 4     
++---XORs : 
+	   2 Input      8 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 180   
+	   4 Input      1 Bit         XORs := 14    
+	   3 Input      1 Bit         XORs := 4     
+	   5 Input      1 Bit         XORs := 2     
++---Registers : 
+	               90 Bit    Registers := 2     
+	               10 Bit    Registers := 2     
+	                8 Bit    Registers := 10    
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 4     
+	                1 Bit    Registers := 60    
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 3     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module trs_scan 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      4 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 90    
+	   4 Input      1 Bit         XORs := 7     
+	   3 Input      1 Bit         XORs := 2     
+	   5 Input      1 Bit         XORs := 1     
++---Registers : 
+	               90 Bit    Registers := 1     
+	               10 Bit    Registers := 1     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 30    
+Module rx_probe 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      8 Bit       Adders := 5     
+	   2 Input      4 Bit       Adders := 2     
++---Registers : 
+	                8 Bit    Registers := 5     
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 2     
+Module status_monitor 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input      8 Bit         XORs := 1     
++---Registers : 
+	                8 Bit    Registers := 5     
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 3     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+WARNING: [Synth 8-3917] design sdi_rx_lvds_top has port ser_reset_n driven by constant 0
+WARNING: [Synth 8-3917] design sdi_rx_lvds_top has port des_cs driven by constant 0
+WARNING: [Synth 8-3917] design sdi_rx_lvds_top has port ser_cs driven by constant 0
+WARNING: [Synth 8-3917] design sdi_rx_lvds_top has port sfp_tx_dis_ctrl driven by constant 0
+INFO: [Synth 8-3886] merging instance 'u_probe/u_scan0/previous_reg[0]' (FD) to 'u_probe/u_scan1/previous_reg[4]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_scan0/previous_reg[1]' (FD) to 'u_probe/u_scan1/previous_reg[3]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_scan0/previous_reg[2]' (FD) to 'u_probe/u_scan1/previous_reg[2]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_scan0/previous_reg[3]' (FD) to 'u_probe/u_scan1/previous_reg[1]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_scan0/previous_reg[4]' (FD) to 'u_probe/u_scan1/previous_reg[0]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_scan0/previous_reg[5]' (FD) to 'u_probe/u_scan1/previous_reg[9]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_scan0/previous_reg[6]' (FD) to 'u_probe/u_scan1/previous_reg[8]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_scan0/previous_reg[7]' (FD) to 'u_probe/u_scan1/previous_reg[7]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_scan0/previous_reg[8]' (FD) to 'u_probe/u_scan1/previous_reg[6]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_scan0/previous_reg[9]' (FD) to 'u_probe/u_scan1/previous_reg[5]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_scan1/previous_reg[5]' (FD) to 'u_probe/last_fall_reg[4]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_scan1/previous_reg[6]' (FD) to 'u_probe/last_fall_reg[3]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_scan1/previous_reg[7]' (FD) to 'u_probe/last_fall_reg[2]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_scan1/previous_reg[8]' (FD) to 'u_probe/last_fall_reg[1]'
+INFO: [Synth 8-3886] merging instance 'u_probe/u_scan1/previous_reg[9]' (FD) to 'u_probe/last_fall_reg[0]'
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 912.375 ; gain = 363.926
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 912.375 ; gain = 363.926
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 912.375 ; gain = 363.926
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 918.316 ; gain = 369.867
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 923.445 ; gain = 374.996
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 923.445 ; gain = 374.996
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 923.445 ; gain = 374.996
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 923.445 ; gain = 374.996
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 923.445 ; gain = 374.996
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 923.445 ; gain = 374.996
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++----------------+---------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name     | RTL Name                        | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++----------------+---------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|sdi_rx_lvds_top | u_probe/u_scan1/history_reg[79] | 3      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|sdi_rx_lvds_top | u_probe/u_scan0/history_reg[79] | 3      | 1     | NO           | NO                 | YES               | 1      | 0       | 
++----------------+---------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------+------+
+|      |Cell      |Count |
++------+----------+------+
+|1     |BUFG      |     2|
+|2     |CARRY4    |    90|
+|3     |IDDR      |     5|
+|4     |LUT1      |    16|
+|5     |LUT2      |    83|
+|6     |LUT3      |    27|
+|7     |LUT4      |   162|
+|8     |LUT5      |    55|
+|9     |LUT6      |   301|
+|10    |SRL16E    |     2|
+|11    |STARTUPE2 |     1|
+|12    |FDRE      |   457|
+|13    |IBUFDS    |     6|
+|14    |OBUF      |     6|
++------+----------+------+
+
+Report Instance Areas: 
++------+------------+---------------+------+
+|      |Instance    |Module         |Cells |
++------+------------+---------------+------+
+|1     |top         |               |  1213|
+|2     |  u_probe   |rx_probe       |  1004|
+|3     |    u_scan0 |trs_scan       |   428|
+|4     |    u_scan1 |trs_scan_0     |   444|
+|5     |  u_status  |status_monitor |   189|
++------+------------+---------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 923.445 ; gain = 374.996
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 4 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:16 ; elapsed = 00:00:20 . Memory (MB): peak = 923.445 ; gain = 253.777
+Synthesis Optimization Complete : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 923.445 ; gain = 374.996
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 102 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 930.262 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+46 Infos, 8 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 930.262 ; gain = 630.414
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 930.262 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'D:/FPGA/sdi_rx_lvds_check/vivado_project/sdi_rx_lvds_check.runs/synth_1/sdi_rx_lvds_top.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file sdi_rx_lvds_top_utilization_synth.rpt -pb sdi_rx_lvds_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 17 12:57:40 2026...

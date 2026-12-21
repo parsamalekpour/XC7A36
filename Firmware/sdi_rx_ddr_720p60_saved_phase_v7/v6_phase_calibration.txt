@@ -1,0 +1,13 @@
+format=V6_720P60_PHASE_1
+selected_index=7
+phase_step=112
+pass_mask=1007
+valid_mask=1023
+qualified_status=1
+y_crc_errors=1
+c_crc_errors=1
+crc_bad_lines=1
+framing_errors=0
+checked_line_delta=235132
+live_switch_delta=157
+exported_utc=2026-12-20T03:55:50Z

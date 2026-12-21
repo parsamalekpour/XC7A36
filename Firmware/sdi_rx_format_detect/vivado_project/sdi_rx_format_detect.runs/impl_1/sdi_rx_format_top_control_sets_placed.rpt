@@ -1,0 +1,111 @@
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+----------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.1 (win64) Build 2552052 Fri May 24 14:49:42 MDT 2019
+| Date         : Thu Dec 17 16:30:24 2026
+| Host         : ParsaMalekpour running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file sdi_rx_format_top_control_sets_placed.rpt
+| Design       : sdi_rx_format_top
+| Device       : xc7a35t
+----------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    33 |
+|    Minimum number of control sets                        |    33 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |   108 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    33 |
+| >= 0 to < 4        |     1 |
+| >= 4 to < 6        |     7 |
+| >= 6 to < 8        |     3 |
+| >= 8 to < 10       |     0 |
+| >= 10 to < 12      |     6 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     4 |
+| >= 16              |    12 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |             384 |          159 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |             206 |           92 |
+| Yes          | No                    | No                     |              80 |           27 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |             174 |           64 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++--------------+----------------------------------------+--------------------------------------------------+------------------+----------------+
+| Clock Signal |              Enable Signal             |                 Set/Reset Signal                 | Slice Load Count | Bel Load Count |
++--------------+----------------------------------------+--------------------------------------------------+------------------+----------------+
+|  status_clk  |                                        | u_status/user_led_i_1_n_0                        |                1 |              1 |
+|  refclk      |                                        |                                                  |                3 |              4 |
+|  rxclk       |                                        | u_probe/u_geom0/emitted_code[3]_i_1_n_0          |                4 |              4 |
+|  refclk      | u_rate/edges                           |                                                  |                3 |              4 |
+|  rxclk       |                                        | u_probe/u_geom1/emitted_code[3]_i_1__0_n_0       |                4 |              4 |
+|  rxclk       | u_probe/u_scan0/sel                    |                                                  |                1 |              4 |
+|  rxclk       | u_probe/u_scan1/fill[3]_i_1_n_0        |                                                  |                1 |              4 |
+|  status_clk  | u_status/led_code[4]_i_1_n_0           |                                                  |                4 |              5 |
+|  status_clk  | u_status/step[5]_i_2_n_0               | u_status/step[5]_i_1_n_0                         |                2 |              6 |
+|  rxclk       | u_probe/u_geom0/eav_q                  |                                                  |                3 |              6 |
+|  rxclk       | u_probe/u_geom1/eav_q                  |                                                  |                2 |              6 |
+|  rxclk       | u_probe/u_geom1/stable_lines           | u_probe/u_geom1/p_0_in[10]                       |                4 |             10 |
+|  rxclk       | u_probe/u_geom0/stable_lines           | u_probe/u_geom0/p_0_in[10]                       |                5 |             10 |
+|  rxclk       | u_probe/u_geom1/v_lines                | u_probe/u_geom1/v_primed                         |                4 |             11 |
+|  rxclk       | u_probe/u_geom0/f_lines                | u_probe/u_geom0/f_lines[10]_i_1_n_0              |                4 |             11 |
+|  rxclk       | u_probe/u_geom0/v_lines                | u_probe/u_geom0/v_primed                         |                5 |             11 |
+|  rxclk       | u_probe/u_geom1/f_lines                | u_probe/u_geom1/f_lines[10]_i_1__0_n_0           |                5 |             11 |
+|  rxclk       | u_probe/u_geom1/sel                    | u_probe/u_scan1/sav1                             |                4 |             14 |
+|  rxclk       | u_probe/u_geom0/line_gap[0]_i_1_n_0    | u_probe/u_scan0/eav0                             |                4 |             14 |
+|  rxclk       | u_probe/u_geom0/sel                    | u_probe/u_scan0/sav0                             |                4 |             14 |
+|  rxclk       | u_probe/u_geom1/line_gap[0]_i_1__0_n_0 | u_probe/u_scan1/eav1                             |                6 |             14 |
+|  refclk      | u_rate/edges0                          | u_rate/edges                                     |                4 |             16 |
+|  refclk      |                                        | u_rate/edges                                     |                5 |             17 |
+|  status_clk  |                                        | u_status/clear                                   |                6 |             24 |
+|  status_clk  |                                        | u_status/led_code[4]_i_1_n_0                     |                6 |             24 |
+|  status_clk  | u_status/sel                           |                                                  |                6 |             24 |
+|  status_clk  | u_status/settle_timer0                 |                                                  |                7 |             27 |
+|  status_clk  |                                        | u_status/seen[31]_i_1_n_0                        |               12 |             32 |
+|  status_clk  | u_status/recent[31]_i_2_n_0            | u_status/clear                                   |               13 |             32 |
+|  rxclk       |                                        | u_probe/u_scan0/phase[0].sav_phase[0]_i_1__0_n_0 |               30 |             50 |
+|  rxclk       |                                        | u_probe/u_scan1/phase[0].sav_phase[0]_i_1_n_0    |               24 |             50 |
+|  status_clk  |                                        |                                                  |               26 |            102 |
+|  rxclk       |                                        |                                                  |              130 |            280 |
++--------------+----------------------------------------+--------------------------------------------------+------------------+----------------+
+
+

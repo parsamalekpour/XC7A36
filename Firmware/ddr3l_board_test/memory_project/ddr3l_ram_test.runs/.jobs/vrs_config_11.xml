@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<Runs Version="1" Minor="0">
+	<Run Id="sdi_ddr_status_vio_synth_1" LaunchDir="D:/FPGA/ddr3l_board_test/memory_project/ddr3l_ram_test.runs/sdi_ddr_status_vio_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="sdi_ddr_tx_vio_synth_1" LaunchDir="D:/FPGA/ddr3l_board_test/memory_project/ddr3l_ram_test.runs/sdi_ddr_tx_vio_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="sdi_ddr_mem_vio_synth_1" LaunchDir="D:/FPGA/ddr3l_board_test/memory_project/ddr3l_ram_test.runs/sdi_ddr_mem_vio_synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado"/>
+	<Run Id="synth_1" LaunchDir="D:/FPGA/ddr3l_board_test/memory_project/ddr3l_ram_test.runs/synth_1" FlowId="Vivado_Synthesis" FromStepId="vivado" ToStepId="vivado">
+		<Parent Id="sdi_ddr_status_vio_synth_1"/>
+		<Parent Id="sdi_ddr_tx_vio_synth_1"/>
+		<Parent Id="sdi_ddr_mem_vio_synth_1"/>
+	</Run>
+	<Parameters>
+		<Parameter Name="runs.monitorLSFJobs" Val="true" Type="bool"/>
+	</Parameters>
+</Runs>
+

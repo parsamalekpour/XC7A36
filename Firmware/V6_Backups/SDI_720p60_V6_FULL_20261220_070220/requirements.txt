@@ -1,0 +1,51 @@
+SDI 720p60 V6 working-project backup
+Created: Sun Dec 20 07:02:20 +0330 2026
+Vivado: 2019.1
+Project: ddr3l_ram_test
+FPGA: xc7a35tcsg324-2
+Top: sdi_rx_ddr_live_mmcm_top
+Generics: MIG_RESET_ACTIVE_LOW=1
+XPM libraries: XPM_CDC XPM_FIFO
+MIG reset ACTIVE LOW
+MIG XML: mig_a.prj
+Implementation status: write_bitstream Complete!
+Source project: D:/FPGA/ddr3l_board_test/memory_project
+Run synth_1: Vivado Synthesis Defaults | synth_design Complete!
+Run mig_7series_0_synth_1: Vivado Synthesis Defaults | synth_design Complete!
+Run ram_data_vio_synth_1: Vivado Synthesis Defaults | synth_design Complete!
+Run ram_status_vio_synth_1: Vivado Synthesis Defaults | synth_design Complete!
+Run ram_bw_status_vio_synth_1: Vivado Synthesis Defaults | synth_design Complete!
+Run ram_bw_vio_synth_1: Vivado Synthesis Defaults | synth_design Complete!
+Run impl_1: Vivado Implementation Defaults | write_bitstream Complete!
+Run mig_7series_0_impl_1: Vivado Implementation Defaults | Not started
+Run ram_data_vio_impl_1: Vivado Implementation Defaults | Not started
+Run ram_status_vio_impl_1: Vivado Implementation Defaults | Not started
+Run ram_bw_status_vio_impl_1: Vivado Implementation Defaults | Not started
+Run ram_bw_vio_impl_1: Vivado Implementation Defaults | Not started
+Run sdi_ddr_status_vio_synth_1: Vivado Synthesis Defaults | synth_design Complete!
+Run sdi_ddr_status_vio_impl_1: Vivado Implementation Defaults | Not started
+Run sdi_ddr_tx_vio_synth_1: Vivado Synthesis Defaults | synth_design Complete!
+Run sdi_ddr_tx_vio_impl_1: Vivado Implementation Defaults | Not started
+Run sdi_ddr_mem_vio_synth_1: Vivado Synthesis Defaults | synth_design Complete!
+Run sdi_ddr_mem_vio_impl_1: Vivado Implementation Defaults | Not started
+Run sdi_rx_scan_vio_synth_1: Vivado Synthesis Defaults | synth_design Complete!
+Run sdi_rx_scan_vio_impl_1: Vivado Implementation Defaults | Not started
+Run sdi_rx_capture_vio_synth_1: Vivado Synthesis Defaults | synth_design Complete!
+Run sdi_rx_capture_vio_impl_1: Vivado Implementation Defaults | Not started
+Run sdi_live_slots_vio_synth_1: Vivado Synthesis Defaults | synth_design Complete!
+Run sdi_live_slots_vio_impl_1: Vivado Implementation Defaults | Not started
+Run sdi_rx_link_vio_synth_1: Vivado Synthesis Defaults | synth_design Complete!
+Run sdi_rx_link_vio_impl_1: Vivado Implementation Defaults | Not started
+Run sdi_rx_mmcm_vio_synth_1: Vivado Synthesis Defaults | synth_design Complete!
+Run sdi_rx_mmcm_vio_impl_1: Vivado Implementation Defaults | Not started
+IP mig_7series_0: xilinx.com:ip:mig_7series:4.2
+IP sdi_ddr_status_vio: xilinx.com:ip:vio:3.0
+IP sdi_ddr_mem_vio: xilinx.com:ip:vio:3.0
+IP sdi_ddr_tx_vio: xilinx.com:ip:vio:3.0
+IP sdi_rx_scan_vio: xilinx.com:ip:vio:3.0
+IP sdi_rx_capture_vio: xilinx.com:ip:vio:3.0
+IP sdi_live_slots_vio: xilinx.com:ip:vio:3.0
+IP sdi_rx_mmcm_vio: xilinx.com:ip:vio:3.0
+
+Use this exact Vivado release and Artix-7 device support.
+

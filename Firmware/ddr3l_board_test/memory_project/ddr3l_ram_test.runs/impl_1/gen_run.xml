@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a35tcsg324-2" LaunchTime="1797739120">
+  <File Type="BITSTR-BMM" Name="sdi_rx_ddr_live_mmcm_v7_top_bd.bmm"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="sdi_rx_ddr_live_mmcm_v7_top_methodology_drc_opted.rpt"/>
+  <File Type="INIT-TIMING" Name="sdi_rx_ddr_live_mmcm_v7_top_timing_summary_init.rpt"/>
+  <File Type="ROUTE-PWR" Name="sdi_rx_ddr_live_mmcm_v7_top_power_routed.rpt"/>
+  <File Type="PA-TCL" Name="sdi_rx_ddr_live_mmcm_v7_top.tcl"/>
+  <File Type="OPT-TIMING" Name="sdi_rx_ddr_live_mmcm_v7_top_timing_summary_opted.rpt"/>
+  <File Type="OPT-DCP" Name="sdi_rx_ddr_live_mmcm_v7_top_opt.dcp"/>
+  <File Type="ROUTE-PWR-SUM" Name="sdi_rx_ddr_live_mmcm_v7_top_power_summary_routed.pb"/>
+  <File Type="REPORTS-TCL" Name="sdi_rx_ddr_live_mmcm_v7_top_reports.tcl"/>
+  <File Type="OPT-DRC" Name="sdi_rx_ddr_live_mmcm_v7_top_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="sdi_rx_ddr_live_mmcm_v7_top.hwdef"/>
+  <File Type="PWROPT-DCP" Name="sdi_rx_ddr_live_mmcm_v7_top_pwropt.dcp"/>
+  <File Type="PWROPT-DRC" Name="sdi_rx_ddr_live_mmcm_v7_top_drc_pwropted.rpt"/>
+  <File Type="PWROPT-TIMING" Name="sdi_rx_ddr_live_mmcm_v7_top_timing_summary_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="sdi_rx_ddr_live_mmcm_v7_top_placed.dcp"/>
+  <File Type="PLACE-IO" Name="sdi_rx_ddr_live_mmcm_v7_top_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="sdi_rx_ddr_live_mmcm_v7_top_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="sdi_rx_ddr_live_mmcm_v7_top_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="sdi_rx_ddr_live_mmcm_v7_top_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="sdi_rx_ddr_live_mmcm_v7_top_control_sets_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="sdi_rx_ddr_live_mmcm_v7_top_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="sdi_rx_ddr_live_mmcm_v7_top_incremental_reuse_pre_placed.rpt"/>
+  <File Type="BG-BGN" Name="sdi_rx_ddr_live_mmcm_v7_top.bgn"/>
+  <File Type="PLACE-TIMING" Name="sdi_rx_ddr_live_mmcm_v7_top_timing_summary_placed.rpt"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="sdi_rx_ddr_live_mmcm_v7_top_postplace_pwropt.dcp"/>
+  <File Type="BG-BIN" Name="sdi_rx_ddr_live_mmcm_v7_top.bin"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="sdi_rx_ddr_live_mmcm_v7_top_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="sdi_rx_ddr_live_mmcm_v7_top_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="sdi_rx_ddr_live_mmcm_v7_top_drc_physopted.rpt"/>
+  <File Type="BITSTR-MSK" Name="sdi_rx_ddr_live_mmcm_v7_top.msk"/>
+  <File Type="PHYSOPT-TIMING" Name="sdi_rx_ddr_live_mmcm_v7_top_timing_summary_physopted.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="sdi_rx_ddr_live_mmcm_v7_top_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="sdi_rx_ddr_live_mmcm_v7_top_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="sdi_rx_ddr_live_mmcm_v7_top_routed_bb.dcp"/>
+  <File Type="ROUTE-DRC" Name="sdi_rx_ddr_live_mmcm_v7_top_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="sdi_rx_ddr_live_mmcm_v7_top_drc_routed.pb"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="sdi_rx_ddr_live_mmcm_v7_top.ltx"/>
+  <File Type="ROUTE-DRC-RPX" Name="sdi_rx_ddr_live_mmcm_v7_top_drc_routed.rpx"/>
+  <File Type="BITSTR-MMI" Name="sdi_rx_ddr_live_mmcm_v7_top.mmi"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="sdi_rx_ddr_live_mmcm_v7_top_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="sdi_rx_ddr_live_mmcm_v7_top_methodology_drc_routed.rpx"/>
+  <File Type="BITSTR-SYSDEF" Name="sdi_rx_ddr_live_mmcm_v7_top.sysdef"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="sdi_rx_ddr_live_mmcm_v7_top_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-PWR-RPX" Name="sdi_rx_ddr_live_mmcm_v7_top_power_routed.rpx"/>
+  <File Type="ROUTE-STATUS" Name="sdi_rx_ddr_live_mmcm_v7_top_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="sdi_rx_ddr_live_mmcm_v7_top_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="sdi_rx_ddr_live_mmcm_v7_top_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="sdi_rx_ddr_live_mmcm_v7_top_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="sdi_rx_ddr_live_mmcm_v7_top_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="sdi_rx_ddr_live_mmcm_v7_top_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="sdi_rx_ddr_live_mmcm_v7_top_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="sdi_rx_ddr_live_mmcm_v7_top_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="sdi_rx_ddr_live_mmcm_v7_top_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="sdi_rx_ddr_live_mmcm_v7_top_bus_skew_routed.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="sdi_rx_ddr_live_mmcm_v7_top_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="sdi_rx_ddr_live_mmcm_v7_top_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="sdi_rx_ddr_live_mmcm_v7_top_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="sdi_rx_ddr_live_mmcm_v7_top_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="sdi_rx_ddr_live_mmcm_v7_top_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="sdi_rx_ddr_live_mmcm_v7_top_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="sdi_rx_ddr_live_mmcm_v7_top_bus_skew_postroute_physopted.pb"/>
+  <File Type="BG-BIT" Name="sdi_rx_ddr_live_mmcm_v7_top.bit"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="sdi_rx_ddr_live_mmcm_v7_top_bus_skew_postroute_physopted.rpx"/>
+  <File Type="BITSTR-RBT" Name="sdi_rx_ddr_live_mmcm_v7_top.rbt"/>
+  <File Type="BITSTR-NKY" Name="sdi_rx_ddr_live_mmcm_v7_top.nky"/>
+  <File Type="BG-DRC" Name="sdi_rx_ddr_live_mmcm_v7_top.drc"/>
+  <File Type="RDI-RDI" Name="sdi_rx_ddr_live_mmcm_v7_top.vdi"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PPRDIR/../../sdi_rx_ddr_720p60/crc18_split.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_rx_ddr_720p60/ddr_capture_arbiter.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_ddr_720p60/ddr_color_pattern.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_rx_ddr_live_720p60/ddr_live_capture.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_rx_ddr_live_720p60/ddr_live_player.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_rx_ddr_720p60/hd_align20.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_rx_ddr_720p60/line_crc20.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_rx_ddr_live_720p60/live_frame_slots.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_rx_ddr_720p60_saved_phase_v7/phase_scan_v7.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_rx_ddr_720p60_mmcm_recovery_v6/rx_direct_meter.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_rx_ddr_720p60/rx_frame_packets.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_rx_ddr_720p60_mmcm_recovery_v6/rx_link_guard_v6.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_rx_ddr_720p60_mmcm_recovery_v6/rx_mmcm_diag.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_rx_ddr_720p60/rx_probe20.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_ddr_720p60/sdi_hd_ddr_core.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_ddr_720p60/tx_frame_unpack.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_rx_ddr_720p60_saved_phase_v7/sdi_rx_ddr_live_mmcm_v7_top.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_rx_ddr_720p60/phase_scan.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_rx_ddr_720p60_mmcm_recovery_v6/sdi_rx_ddr_live_mmcm_top.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_rx_ddr_720p60_link_guard_v5/rx_link_guard.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_rx_ddr_720p60_link_guard_v5/sdi_rx_ddr_live_link_top.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_rx_ddr_live_720p60/sdi_rx_ddr_live_top.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_rx_ddr_720p60/ddr_capture.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_ddr_720p60/ddr_frame_player.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_rx_ddr_720p60/sdi_rx_ddr_top.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_ddr_720p60/sdi_ddr_top.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../ddr3l_bandwidth_stress/ddr_bw_engine.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../ddr3l_bandwidth_stress/ddr_bw_top.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../ram_test_engine.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../ddr_ram_top.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/ip/mig_7series_0/mig_a.prj">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="ScopedToCell" Val="mig_7series_0"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="sdi_rx_ddr_live_mmcm_v7_top"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PPRDIR/../common_board.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../memory_board.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_ddr_720p60/tx_clock.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_ddr_720p60/tx_pins.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_ddr_720p60/cdc_playback.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="ProcessingOrder" Val="LATE"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_rx_ddr_720p60/rx_capture.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../sdi_rx_ddr_720p60_link_guard_v5/rx_link_inputs.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2019"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design">
+      <Option Id="Directive">0</Option>
+    </Step>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design">
+      <Option Id="Directive">0</Option>
+    </Step>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream" PreStepTclHook="$PPRDIR/../../sdi_rx_ddr_720p60/check_all_pinout.tcl"/>
+  </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="sdi_ddr_status_vio"/>
+  <BlockFileSet Type="BlockSrcs" Name="mig_7series_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="sdi_ddr_tx_vio"/>
+  <BlockFileSet Type="BlockSrcs" Name="sdi_live_slots_vio"/>
+  <BlockFileSet Type="BlockSrcs" Name="sdi_ddr_mem_vio"/>
+  <BlockFileSet Type="BlockSrcs" Name="sdi_rx_scan_vio"/>
+  <BlockFileSet Type="BlockSrcs" Name="sdi_rx_mmcm_vio"/>
+  <BlockFileSet Type="BlockSrcs" Name="sdi_rx_capture_vio"/>
+</GenRun>

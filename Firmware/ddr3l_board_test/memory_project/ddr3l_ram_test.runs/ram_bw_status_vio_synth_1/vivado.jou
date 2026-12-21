@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Sat Dec 19 08:16:57 2026
+# Process ID: 13344
+# Current directory: D:/FPGA/ddr3l_board_test/memory_project/ddr3l_ram_test.runs/ram_bw_status_vio_synth_1
+# Command line: vivado.exe -log ram_bw_status_vio.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source ram_bw_status_vio.tcl
+# Log file: D:/FPGA/ddr3l_board_test/memory_project/ddr3l_ram_test.runs/ram_bw_status_vio_synth_1/ram_bw_status_vio.vds
+# Journal file: D:/FPGA/ddr3l_board_test/memory_project/ddr3l_ram_test.runs/ram_bw_status_vio_synth_1\vivado.jou
+#-----------------------------------------------------------
+source ram_bw_status_vio.tcl -notrace

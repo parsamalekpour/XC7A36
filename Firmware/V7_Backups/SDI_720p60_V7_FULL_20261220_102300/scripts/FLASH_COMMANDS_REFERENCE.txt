@@ -1,0 +1,23 @@
+The EXACT cold-boot tested MCS in firmware/flash/known_good takes
+precedence. Do NOT regenerate it to restore the proven programming image.
+Current project configuration property snapshot may differ from that
+binary if flash properties were edited interactively after implementation.
+
+For a DELIBERATE new implementation, with V7 implemented design open:
+  set_property CONFIG_MODE SPIx1 [current_design]
+  set_property CONFIG_VOLTAGE 3.3 [current_design]
+  set_property CFGBVS VCCO [current_design]
+  set_property BITSTREAM.CONFIG.SPI_BUSWIDTH 1 [current_design]
+  set_property BITSTREAM.CONFIG.SPI_32BIT_ADDR YES [current_design]
+  set_property BITSTREAM.CONFIG.CONFIGRATE 3 [current_design]
+  set_property BITSTREAM.CONFIG.SPI_FALL_EDGE NO [current_design]
+  set_property BITSTREAM.CONFIG.EXTMASTERCCLK_EN Disable [current_design]
+  set_property BITSTREAM.STARTUP.STARTUPCLK CCLK [current_design]
+  report_drc
+  write_bitstream D:/FPGA/NEW_V7_FLASH/new_v7.bit
+  write_cfgmem -format mcs -size 32 -interface SPIx1 -loadbit "up 0x00000000 D:/FPGA/NEW_V7_FLASH/new_v7.bit" -file D:/FPGA/NEW_V7_FLASH/new_v7.mcs
+Create the output folder beforehand. The above is a new image, not the
+archive copy. If specifically testing SPIx4, set CONFIG_MODE SPIx4,
+SPI_BUSWIDTH 4, CONFIGRATE 6 and write_cfgmem -interface SPIx4 instead.
+Confirm timing/DRC and actual cold boot before calling any new variant
+known-good. Never overwrite the original flash backup files.

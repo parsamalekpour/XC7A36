@@ -1,0 +1,11 @@
+===================================
+Configuration Memory information
+===================================
+File Format        MCS
+Interface          SMAPX8
+Size               32M
+Start Address      0x00000000
+End Address        0x01FFFFFF
+
+Addr1         Addr2         Date                    File(s)
+0x00000000    0x0021728B    Dec 16 21:16:32 2026    D:/FPGA/sdi_576i50/vivado_project/sdi_576i50.runs/impl_1/sdi_test_top.bit

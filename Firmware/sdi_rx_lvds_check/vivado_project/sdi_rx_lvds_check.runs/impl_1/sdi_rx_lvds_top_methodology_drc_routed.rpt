@@ -1,0 +1,71 @@
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.1 (win64) Build 2552052 Fri May 24 14:49:42 MDT 2019
+| Date         : Thu Dec 17 12:59:27 2026
+| Host         : ParsaMalekpour running 64-bit major release  (build 9200)
+| Command      : report_methodology -file sdi_rx_lvds_top_methodology_drc_routed.rpt -pb sdi_rx_lvds_top_methodology_drc_routed.pb -rpx sdi_rx_lvds_top_methodology_drc_routed.rpx
+| Design       : sdi_rx_lvds_top
+| Device       : xc7a35tcsg324-2
+| Speed File   : -2
+| Design State : Fully Routed
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Methodology
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+             Max violations: <unlimited>
+             Violations found: 7
++-----------+----------+------------------------------------------+------------+
+| Rule      | Severity | Description                              | Violations |
++-----------+----------+------------------------------------------+------------+
+| TIMING-15 | Warning  | Large hold violation on inter-clock path | 5          |
+| TIMING-18 | Warning  | Missing input or output delay            | 2          |
++-----------+----------+------------------------------------------+------------+
+
+2. REPORT DETAILS
+-----------------
+TIMING-15#1 Warning
+Large hold violation on inter-clock path  
+There is a large inter-clock skew of 3.445 ns between rx_p[1] (clocked by rxclk) and rx_lane[1].u_ddr/D (clocked by rxclk) that results in large hold timing violation(s) of -2.814 ns. Fixing large hold violations during routing might impact setup slack and result in more difficult timing closure
+Related violations: <none>
+
+TIMING-15#2 Warning
+Large hold violation on inter-clock path  
+There is a large inter-clock skew of 3.447 ns between rx_p[0] (clocked by rxclk) and rx_lane[0].u_ddr/D (clocked by rxclk) that results in large hold timing violation(s) of -2.814 ns. Fixing large hold violations during routing might impact setup slack and result in more difficult timing closure
+Related violations: <none>
+
+TIMING-15#3 Warning
+Large hold violation on inter-clock path  
+There is a large inter-clock skew of 3.447 ns between rx_p[4] (clocked by rxclk) and rx_lane[4].u_ddr/D (clocked by rxclk) that results in large hold timing violation(s) of -2.817 ns. Fixing large hold violations during routing might impact setup slack and result in more difficult timing closure
+Related violations: <none>
+
+TIMING-15#4 Warning
+Large hold violation on inter-clock path  
+There is a large inter-clock skew of 3.449 ns between rx_p[2] (clocked by rxclk) and rx_lane[2].u_ddr/D (clocked by rxclk) that results in large hold timing violation(s) of -2.799 ns. Fixing large hold violations during routing might impact setup slack and result in more difficult timing closure
+Related violations: <none>
+
+TIMING-15#5 Warning
+Large hold violation on inter-clock path  
+There is a large inter-clock skew of 3.449 ns between rx_p[3] (clocked by rxclk) and rx_lane[3].u_ddr/D (clocked by rxclk) that results in large hold timing violation(s) of -2.815 ns. Fixing large hold violations during routing might impact setup slack and result in more difficult timing closure
+Related violations: <none>
+
+TIMING-18#1 Warning
+Missing input or output delay  
+An output delay is missing on des_reset_n relative to clock(s) status_clk
+Related violations: <none>
+
+TIMING-18#2 Warning
+Missing input or output delay  
+An output delay is missing on user_led relative to clock(s) status_clk
+Related violations: <none>
+
+

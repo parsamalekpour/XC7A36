@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Thu Dec 17 12:57:09 2026
+# Process ID: 9748
+# Current directory: D:/FPGA/sdi_rx_lvds_check/vivado_project/sdi_rx_lvds_check.runs/synth_1
+# Command line: vivado.exe -log sdi_rx_lvds_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source sdi_rx_lvds_top.tcl
+# Log file: D:/FPGA/sdi_rx_lvds_check/vivado_project/sdi_rx_lvds_check.runs/synth_1/sdi_rx_lvds_top.vds
+# Journal file: D:/FPGA/sdi_rx_lvds_check/vivado_project/sdi_rx_lvds_check.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source sdi_rx_lvds_top.tcl -notrace

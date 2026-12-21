@@ -1,0 +1,4 @@
+BOOT_PHASE_INDEX=7
+phase_step=112
+The actual current generic is the rebuild authority.
+
